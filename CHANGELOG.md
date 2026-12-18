@@ -6,6 +6,9 @@ each set of decisions will be tagged so that users can pin a version.
 
 ## Unreleased
 
+- Questions reviewed (2026-12-18): Q04, Q09, Q11, Q12, Q14, Q15 and Q16 answered from the
+  scheme documents; Q03, Q07 and Q24 merged into Q23, Q20 and Q01; Q06, Q10, Q21 and Q22 closed
+  without a decision. Six questions stay open for RSEA and SAFRING.
 - Q19 (decided by A Rocha Kenya, 2026-12-18): the proposed code R = resighting is withdrawn.
   R is entered as AFRING's R = rehabilitated and released; resightings use 4. Q01 now asks
   whether RSEA adopts 4. New questions on R vs S and Cond 6, and on 3 and D in RSEA.
