@@ -43,7 +43,7 @@
   skos:notation "4" ;
   skos:prefLabel "resighting"@en ;
   skos:definition "Ringed bird identified without being caught."@en ;
-  skos:scopeNote "Dropped from the 2002 workbook."@en ;
+  skos:scopeNote "Dropped from the 2002 workbook; back in the 2017 SAFRING template and on the AFRING upload page (Q02)."@en ;
   skos:altLabel "resighting record"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/L> a skos:Concept ;
@@ -83,7 +83,7 @@
   skos:notation "R" ;
   skos:prefLabel "resighting"@en ;
   skos:definition "Ringed bird identified alive without being caught (colour rings or flags read in the field)."@en ;
-  skos:scopeNote "Would separate resightings from retraps, which share code 2. The SAFRING 2001 manual used 4 for this."@en ;
+  skos:scopeNote "Would separate resightings from retraps, which share code 2. SAFRING uses 4 for this, and on the AFRING upload page R means rehabilitated and released (Q19)."@en ;
   skos:editorialNote "Proposed by A Rocha Kenya; not in any scheme document."@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/safring_2001> a skos:Collection ;
@@ -433,7 +433,7 @@
   skos:notation "10" ;
   skos:prefLabel "blood sample"@en ;
   skos:definition "Blood sample taken."@en ;
-  skos:scopeNote "Says nothing about the condition of the bird."@en ;
+  skos:scopeNote "Says nothing about the condition of the bird. On the AFRING upload page; not accepted by the SAFRING template validation (Q20)."@en ;
   skos:altLabel "blood sample taken"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/condition/safring_2001> a skos:Collection ;
@@ -568,7 +568,7 @@
   skos:notation "11" ;
   skos:prefLabel "geolocator"@en ;
   skos:definition "Light-level geolocator or other data logger, usually on a leg-loop harness."@en ;
-  skos:scopeNote "Code 5 (harness) describes the attachment, not the device. Write the logger ID in the notes."@en ;
+  skos:scopeNote "Also on the AFRING upload page as 11 = Geolocator (Q08); not yet accepted by the SAFRING template validation. Code 5 (harness) describes the attachment, not the device. Write the logger ID in the notes."@en ;
   skos:editorialNote "Proposed by A Rocha Kenya; not in any scheme document."@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/safring_2001> a skos:Collection ;
@@ -594,7 +594,7 @@
   skos:notation "0" ;
   skos:prefLabel "none"@en ;
   skos:definition "No brood patch: at least some feathers growing on the belly."@en ;
-  skos:scopeNote "SAFRING has a Brood column without a code list (unverified)."@en ;
+  skos:scopeNote "SAFRING/AFRING Brood is binary: 0 or n = none, 1 or y = present (AFRING upload page). Older data may use the BTO/EURING 0-5 scale (Q10)."@en ;
   skos:altLabel "no brood patch: at least some feathers growing on belly"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/brood_patch/1> a skos:Concept ;
@@ -628,7 +628,7 @@
   skos:notation "1" ;
   skos:prefLabel "folded knee to folded foot"@en ;
   skos:definition "From behind the folded knee to the folded foot."@en ;
-  skos:scopeNote "SAFRING recommends the ESF method (foot bent 90 degrees) and has no method column."@en ;
+  skos:scopeNote "The SAFRING manual recommends the ESF method (foot bent 90 degrees, from the notch), which has the end points of 4 (Q11). AFRING has a free-text Tarsus_method field."@en ;
   skos:altLabel "from behind folded knee to folded foot (standard in East Africa)"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/tarsus_method/2> a skos:Concept ;
@@ -781,7 +781,7 @@
   skos:notation "8" ;
   skos:prefLabel "full-grown, age uncertain"@en ;
   skos:definition "Full-grown feather whose generation is uncertain."@en ;
-  skos:scopeNote "2001 manual only (unverified in the 2002 workbook)."@en ;
+  skos:scopeNote "2001 manual ch. 6 and the AFRING upload page; not in the 2002-2017 workbooks (Q13)."@en ;
   skos:altLabel "full-grown, age uncertain"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/9> a skos:Concept ;
@@ -798,7 +798,8 @@
   skos:notation "X" ;
   skos:prefLabel "absent"@en ;
   skos:definition "Feather absent (e.g. reduced P10)."@en ;
-  skos:scopeNote "2001 manual only (unverified in the 2002 workbook)."@en ;
+  skos:scopeNote "Only drawn on an example moult card (2001 manual ch. 6, Fig. 6.12), not a defined code; write nine digits instead (Q13)."@en ;
+  owl:deprecated true ;
   skos:altLabel "absent P10"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/safring_2001> a skos:Collection ;
@@ -956,7 +957,7 @@
   skos:notation "0" ;
   skos:prefLabel "0"@en ;
   skos:definition "No visible fat."@en ;
-  skos:scopeNote "Kaiser (1993) 0-8 scale. The SAFRING 2001 manual describes it but neither schedule has a fat column."@en ;
+  skos:scopeNote "Kaiser (1993) 0-8 scale, = EURING fat method E (ESF). The SAFRING 2001 manual describes it but neither schedule has a fat column."@en ;
   skos:editorialNote "Proposed by A Rocha Kenya; not in any scheme document."@en .
 
 <https://raphaelnussbaumer.com/afring-codes/fat/1> a skos:Concept ;
@@ -1035,7 +1036,7 @@
   skos:notation "0" ;
   skos:prefLabel "0"@en ;
   skos:definition "Pectoral muscle score 0 on a 0-3 scale."@en ;
-  skos:scopeNote "Neither schedule has a pectoral muscle column."@en ;
+  skos:scopeNote "Same 0-3 scale as ESF and EURING Pectoral Muscle (Q16). Neither schedule has a pectoral muscle column."@en ;
   skos:editorialNote "Proposed by A Rocha Kenya; not in any scheme document."@en .
 
 <https://raphaelnussbaumer.com/afring-codes/pectoral_muscle/1> a skos:Concept ;

@@ -10,4 +10,4 @@ notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_
 8,radio / transponder,Radio transmitter or transponder.,,accepted,,radio / transponder,radio / transponder,radio / transponder
 9,satellite,Satellite transmitter.,,accepted,,satellite,satellite,satellite
 10,Canadian,Colour ring with an inscription.,,accepted,,Canadian,Canadian,
-11,geolocator,"Light-level geolocator or other data logger, usually on a leg-loop harness.","Code 5 (harness) describes the attachment, not the device. Write the logger ID in the notes.",proposed,A Rocha Kenya,,,
+11,geolocator,"Light-level geolocator or other data logger, usually on a leg-loop harness.","Also on the AFRING upload page as 11 = Geolocator (Q08); not yet accepted by the SAFRING template validation. Code 5 (harness) describes the attachment, not the device. Write the logger ID in the notes.",proposed,A Rocha Kenya,,,

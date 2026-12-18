@@ -1,4 +1,4 @@
 notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016
-0,none,No brood patch: at least some feathers growing on the belly.,SAFRING has a Brood column without a code list (unverified).,accepted,,,,no brood patch: at least some feathers growing on belly
+0,none,No brood patch: at least some feathers growing on the belly.,"SAFRING/AFRING Brood is binary: 0 or n = none, 1 or y = present (AFRING upload page). Older data may use the BTO/EURING 0-5 scale (Q10).",accepted,,,,no brood patch: at least some feathers growing on belly
 1,possible,"Possible brood patch: naked belly but skin quite tight, not vascularised.",,accepted,,,,"possible brood patch: naked belly but skin quite tight, not vascularised"
 2,definite,Definite brood patch: skin heavily wrinkled and vascularised.,,accepted,,,,definite brood patch: skin heavily wrinkled and vascularised
