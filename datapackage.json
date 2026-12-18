@@ -198,6 +198,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -265,6 +273,14 @@
           },
           {
             "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
             "type": "string"
           }
         ],
@@ -334,6 +350,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -401,6 +425,14 @@
           },
           {
             "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
             "type": "string"
           }
         ],
@@ -470,6 +502,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -537,6 +577,14 @@
           },
           {
             "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
             "type": "string"
           }
         ],
@@ -606,6 +654,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -673,6 +729,14 @@
           },
           {
             "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
             "type": "string"
           }
         ],
@@ -742,6 +806,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -809,6 +881,14 @@
           },
           {
             "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
             "type": "string"
           }
         ],
@@ -878,6 +958,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -946,6 +1034,14 @@
           {
             "name": "rsea_2016",
             "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -1013,6 +1109,14 @@
           },
           {
             "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
             "type": "string"
           }
         ],

@@ -1,5 +1,5 @@
-notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016
-0,none,No moult in the area checked.,"Three digits: head, upperparts, underparts (e.g. 013).",accepted,,,,no moult
-1,light,One or two feathers moulting in the area checked.,,accepted,,,,one or two feathers moulting
-2,moderate,Quite a lot of feathers moulting.,,accepted,,,,quite a lot moulting
-3,heavy,Heavy moult.,,accepted,,,,heavy moult
+notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
+0,none,No moult in the area checked.,"Three digits: head, upperparts, underparts (e.g. 013).",accepted,,,,no moult,,
+1,light,One or two feathers moulting in the area checked.,,accepted,,,,one or two feathers moulting,,
+2,moderate,Quite a lot of feathers moulting.,,accepted,,,,quite a lot moulting,,
+3,heavy,Heavy moult.,,accepted,,,,heavy moult,,

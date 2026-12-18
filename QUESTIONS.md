@@ -17,8 +17,8 @@ CHANGELOG.md.
 - **Q04** (code `L`): 0 (ring issued) and L (lost ring) are ring-stock records, not birds, but share the Code column of the bird schedule. Should ring stock be reported separately?
   RSEA asks for species number 9999 on a lost ring. AFRING keeps 0 (ring issued) and L (lost or destroyed ring) and adds D (destroyed ring, no records); the SAFRING template Methods sheet has ring stock entered in the same Rings sheet. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data; SAFRING_data_upload_interim_template_2026.xlsx (2026-01-21), https://www.ringing.africa/resources/downloads/SAFRING_data_upload_interim_template_2026.xlsx. No RSEA document found.
   *Raised by A Rocha Kenya; Ringing DP.*
-- **Q19** (code `R`): The AFRING upload page uses R = rehabilitated and released, and adds 3 (retrap by a non-ringer) and D (destroyed ring, no records). Withdraw the A Rocha Kenya proposal R = resighting in favour of 4? Add 3 and D here, and does RSEA use them?
-  AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data.
+- **Q19** (code `R`): The AFRING upload page uses R = rehabilitated and released, which clashes with the A Rocha Kenya proposal R = resighting. Withdraw the proposal in favour of 4? How does R differ from S and from Cond 6? Does RSEA use 3 (retrap by a non-ringer) and D (destroyed ring)?
+  3 and D were added from the AFRING upload page; R keeps the proposed meaning, so the AFRING R is not in the list. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data.
   *Raised by Ringing DP.*
 
 ### Age
@@ -38,9 +38,6 @@ CHANGELOG.md.
 
 ### Marks
 
-- **Q08** (code `11`): There is no code for geolocators or GPS loggers; 5 (harness) describes the attachment, not the device. Add 11 = geolocator, or a code per device type?
-  A Rocha Kenya uses 11 for geolocators and exports it as 5. AFRING lists 11 = Geolocator (and 10 = colour ring with inscription); the 2017/2026 template Lookups stop at 10 and its validation rejects 11. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data; SAFRING_data_upload_interim_template_2026.xlsx (2026-01-21), https://www.ringing.africa/resources/downloads/SAFRING_data_upload_interim_template_2026.xlsx. Can be accepted once the AFRING upload page is added as a document (Q21).
-  *Raised by A Rocha Kenya; Ringing DP.*
 - **Q09** (code `1`): SAFRING and RSEA write colour-ring combinations differently. Agree on one notation?
   RSEA: left leg # right leg, top to bottom, * for the knee, x for an empty position. SAFRING: legs separated by a comma and rings by /. The SAFRING templates keep the 2001 notation (legs separated by a comma, rings by /); the AFRING page says the Colours field has no set format. SAFRING Bird Ringing Manual (2001) ch. 9 p. 72; AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data. No RSEA document found.
   *Raised by Ringing DP.*
@@ -68,6 +65,9 @@ CHANGELOG.md.
 - **Q14** (code `bu`): bu for Burundi is not the ISO 3166-1 code (BI). Use ISO codes throughout?
   The other RSEA country codes are lower-case ISO codes. The 2017 and 2026 SAFRING Lookups add ISO alpha-2 codes, including BI for Burundi, next to the old lower-case codes. SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups, https://www.ringing.africa/resources/downloads/upload.xls. No RSEA document found.
   *Raised by Ringing DP.*
+- **Q22**: SAFRING has no country list but a Prov field: upper-case codes for South African provinces, the old lower-case codes for neighbouring countries and, from 2017, ISO codes for all countries, so EC is both Eastern Cape and Ecuador. AFRING asks for the full country name in Country. Should the SAFRING Prov list be added here, and should EC be resolved?
+  SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups (Prov), https://www.ringing.africa/resources/downloads/upload.xls; AFRING upload page, https://www.ringing.africa/upload_data. Only mz (Mozambique) is in both lists.
+  *Raised by Ringing DP.*
 
 ### Fat score
 
@@ -92,8 +92,8 @@ CHANGELOG.md.
 - **Q20**: The AFRING upload page lists Mark 11 (geolocator) and Cond 10 (blood sample), but the SAFRING 2017 and 2026 templates validate Mark as 0-10 and Cond as 0 and 5-9. Which list does the portal enforce, and will the template be updated?
   AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data; SAFRING_data_upload_interim_template_2026.xlsx (2026-01-21), https://www.ringing.africa/resources/downloads/SAFRING_data_upload_interim_template_2026.xlsx.
   *Raised by Ringing DP.*
-- **Q21**: The safring_2002 document (birds4africa copy) has a version 1 (2002) Introduction but a later Rings sheet (Country, Brood, Ring_time, Trainee columns; example dated 2013). Should the column cite sked.xls (v1, 2002), and should the 2017 template and the AFRING upload page be added as documents?
-  sked.xls v1 21 Jun 2002: https://www.ringing.africa/resources/downloads/sked.xls; SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups, https://www.ringing.africa/resources/downloads/upload.xls; AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data.
+- **Q21**: The safring_2002 document (birds4africa copy) has a version 1 (2002) Introduction but a later Rings sheet (Country, Brood, Ring_time, Trainee columns; example dated 2013). Should the column cite sked.xls (v1, 21 June 2002) instead?
+  The 2017 template and the AFRING upload page were added as documents safring_2017 and afring_2026 on 2026-12-18. sked.xls v1 21 Jun 2002: https://www.ringing.africa/resources/downloads/sked.xls; SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups, https://www.ringing.africa/resources/downloads/upload.xls; AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data.
   *Raised by Ringing DP.*
 
 ## Answered
@@ -104,6 +104,13 @@ CHANGELOG.md.
   In the 2001 manual; the 2002 workbook drops it and adds 0 and S. Valid again: 4 is in the 2017 SAFRING template (Lookups and the Code validation; absent from the 2014 v2 and 2002 v1 files) and on the AFRING upload page. SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups, https://www.ringing.africa/resources/downloads/upload.xls; AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data. Used in the SAFRING 2017 ringing report (Paijmans et al. 2019, Biodiversity Observations 10.11, Tables 3-4).
   *Raised by Ringing DP.*
   **Answer:** Yes. 4 = resighting (visual or photograph) is a current SAFRING/AFRING code: back in the 2017 template and on the AFRING upload page.
+
+### Marks
+
+- **Q08** (code `11`): There is no code for geolocators or GPS loggers; 5 (harness) describes the attachment, not the device. Add 11 = geolocator, or a code per device type?
+  A Rocha Kenya uses 11 for geolocators and exports it as 5. AFRING lists 11 = Geolocator (and 10 = colour ring with inscription); the 2017/2026 template Lookups stop at 10 and its validation rejects 11. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data; SAFRING_data_upload_interim_template_2026.xlsx (2026-01-21), https://www.ringing.africa/resources/downloads/SAFRING_data_upload_interim_template_2026.xlsx.
+  *Raised by A Rocha Kenya; Ringing DP.*
+  **Answer:** AFRING added 11 = geolocator to the Mark list (AFRING upload page). The SAFRING template validation does not accept it yet (Q20).
 
 ### Feather moult score
 

@@ -1,8 +1,8 @@
-notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016
-0,good,"Nothing special: bird in good condition, released where caught.",,accepted,,no other code required,good,good
-5,kept,Kept for an experiment before release.,,accepted,,,kept for experiment before release,kept for experiment before release
-6,rehabilitated,Rehabilitated before release.,,accepted,,rehabilitated,rehabilitated,rehabilitated
-7,captive-bred,Artificially reared or captive-bred.,,accepted,,artificially reared,artificially reared,captive-bred
-8,released elsewhere,Released away from the place of capture.,,accepted,,released away from place of capture,released away from capture place,released away from capture place
-9,oiled and cleaned,Oiled and cleaned before release.,,accepted,,oiled and cleaned,oiled and cleaned,oiled and cleaned
-10,blood sample,Blood sample taken.,Says nothing about the condition of the bird. On the AFRING upload page; not accepted by the SAFRING template validation (Q20).,accepted,,,,blood sample taken
+notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
+0,good,"Nothing special: bird in good condition, released where caught.",,accepted,,no other code required,good,good,good,no further information required
+5,kept,Kept for an experiment before release.,,accepted,,,kept for experiment before release,kept for experiment before release,kept for experiment before release,kept for experiment before release
+6,rehabilitated,Rehabilitated before release.,,accepted,,rehabilitated,rehabilitated,rehabilitated,rehabilitated,rehabilitated
+7,captive-bred,Artificially reared or captive-bred.,,accepted,,artificially reared,artificially reared,captive-bred,artificially reared,artificially reared
+8,released elsewhere,Released away from the place of capture.,,accepted,,released away from place of capture,released away from capture place,released away from capture place,released away from capture place,released away from place of capture
+9,oiled and cleaned,Oiled and cleaned before release.,,accepted,,oiled and cleaned,oiled and cleaned,oiled and cleaned,oiled and cleaned,oiled and cleaned
+10,blood sample,Blood sample taken.,Says nothing about the condition of the bird. On the AFRING upload page; not accepted by the SAFRING template validation (Q20).,accepted,,,,blood sample taken,,blood sample taken

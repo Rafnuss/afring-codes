@@ -51,7 +51,7 @@ become in `skos/afring-codes.ttl`.
 | `scopeNote` | differences between schemes, warnings (e.g. not the EURING meaning) |
 | `status` | `accepted` (in a scheme document), `proposed` (suggested, in no document yet), `deprecated` (retired by a decision) |
 | `proposed_by` | for a proposed code, who proposed it |
-| `safring_2001`, `safring_2002`, `rsea_2016` | the wording in that document (see `documents.csv`); empty = not in it |
+| `safring_2001`, `safring_2002`, `rsea_2016`, `safring_2017`, `afring_2026` | the wording in that document (see `documents.csv`); empty = not in it |
 
 In SKOS each list is a `skos:ConceptScheme` and each code a `skos:Concept`. The codes of
 one document form a `skos:Collection` (e.g. `age/rsea_2016`), and its wording is kept as a
@@ -82,15 +82,17 @@ same layout.
 
 ## Sources
 
-Accessed 2026-12-17. See `documents.csv`.
+Accessed 2026-12-17 (the 2017 and 2026 documents 2026-12-18). See `documents.csv`.
 
 | Column | Document |
 |---|---|
 | `safring_2001` | SAFRING Bird Ringing Manual (de Beer et al. 2001), chapter 9 *Ringing administration*: <https://www.ringing.africa/resources/manuals/ring-manual-09.pdf> |
 | `safring_2002` | SAFRING Excel Rings program, Version 1 (21 June 2002), sheets Methods and Lookups: <https://birds4africa.org/wp-content/uploads/2022/11/Safring-form-for-data-upload.xls> |
 | `rsea_2016` | RSEA Electronic Ring Schedule, March 2016 (sheets Introduction and Lookups), copy in the Ngulia workbooks: <https://github.com/A-Rocha-Kenya/ngulia-dataset> |
+| `safring_2017` | SAFRING Excel Rings program, Version 2 (27 June 2017), sheets Introduction, Methods and Lookups; the interim 2026 template keeps these sheets: <https://www.ringing.africa/resources/downloads/upload.xls> |
+| `afring_2026` | AFRING, *Upload your data to Afring*, column requirements (undated, read 2026-12-18): <https://www.ringing.africa/upload_data> |
 
-The AFRING portal (<https://www.ringing.africa>) does not publish its validation lists.
+The AFRING upload page lists the codes, but the 2017 template's validation is older (Q20); whether the portal checks uploads against either list is not published.
 
 ## Licence
 

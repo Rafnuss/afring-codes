@@ -6,10 +6,14 @@ each set of decisions will be tagged so that users can pin a version.
 
 ## Unreleased
 
+- Two new documents, one column each in every code list: `safring_2017` (SAFRING Excel
+  Rings program v2, 27 June 2017) and `afring_2026` (AFRING upload page). New encounter codes
+  3 (retrap by non-ringer) and D (destroyed ring) from the AFRING page. Marks 11 (geolocator)
+  accepted (Q08). The AFRING meaning of R (rehabilitated) is not added: it clashes with the
+  proposed R = resighting (Q19). New question Q22 on the SAFRING Prov list.
+
 - Q02: encounter 4 (resighting) is current again in SAFRING/AFRING (2017 template, AFRING
   upload page); scope note updated. Source documents, not a new decision.
-- Q08: marks 11 (geolocator) is on the AFRING upload page; it stays proposed until that page
-  is added as a document (Q21).
 - Q13: feather moult X set to deprecated: it was never a defined SAFRING code, only drawn on an
   example card in the 2001 manual; 8 stays.
 - Evidence from scheme documents added to Q01-Q18; new questions Q19-Q21.

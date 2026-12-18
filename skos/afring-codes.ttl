@@ -14,6 +14,8 @@
   skos:prefLabel "ring issued"@en ;
   skos:definition "Ring issued to the ringer, entered when the rings arrive. A ring-stock record, not a bird."@en ;
   skos:altLabel "ring issued"@en ;
+  skos:altLabel "ring issued"@en ;
+  skos:altLabel "ring issued"@en ;
   skos:altLabel "ring issued"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/1> a skos:Concept ;
@@ -24,7 +26,9 @@
   skos:definition "Bird newly ringed and released."@en ;
   skos:altLabel "newly ringed bird"@en ;
   skos:altLabel "ring on bird / release"@en ;
-  skos:altLabel "new ring on bird / release"@en .
+  skos:altLabel "new ring on bird / release"@en ;
+  skos:altLabel "ring on bird / release"@en ;
+  skos:altLabel "ringing initial record"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/2> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
@@ -32,10 +36,21 @@
   skos:notation "2" ;
   skos:prefLabel "retrap"@en ;
   skos:definition "Ringed bird caught again, or resighted."@en ;
-  skos:scopeNote "Retraps and resightings share this code, except in the 2001 manual (4 = resighting)."@en ;
+  skos:scopeNote "Retraps and resightings share this code, except in the 2001 manual, the 2017 template and on the AFRING upload page (4 = resighting). AFRING: retrap by the ringer; 3 = retrap by a non-ringer."@en ;
   skos:altLabel "recapture / control / resighting"@en ;
   skos:altLabel "retrap, resighting"@en ;
-  skos:altLabel "retrap, resighting"@en .
+  skos:altLabel "retrap, resighting"@en ;
+  skos:altLabel "retrap, resighting"@en ;
+  skos:altLabel "retrap by ringer"@en .
+
+<https://raphaelnussbaumer.com/afring-codes/encounter/3> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/encounter> ;
+  skos:notation "3" ;
+  skos:prefLabel "retrap by non-ringer"@en ;
+  skos:definition "Ringed bird caught again by someone who is not a ringer."@en ;
+  skos:scopeNote "AFRING upload page only (Q19)."@en ;
+  skos:altLabel "retrap by non-ringer"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/4> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
@@ -44,7 +59,18 @@
   skos:prefLabel "resighting"@en ;
   skos:definition "Ringed bird identified without being caught."@en ;
   skos:scopeNote "Dropped from the 2002 workbook; back in the 2017 SAFRING template and on the AFRING upload page (Q02)."@en ;
-  skos:altLabel "resighting record"@en .
+  skos:altLabel "resighting record"@en ;
+  skos:altLabel "resighting record"@en ;
+  skos:altLabel "resighting (visual or photograph)"@en .
+
+<https://raphaelnussbaumer.com/afring-codes/encounter/D> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/encounter> ;
+  skos:notation "D" ;
+  skos:prefLabel "destroyed ring"@en ;
+  skos:definition "Ring destroyed, with no bird records. A ring-stock record, not a bird."@en ;
+  skos:scopeNote "AFRING upload page only; L also covers destroyed rings (Q19)."@en ;
+  skos:altLabel "destroyed ring, no records"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/L> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
@@ -53,6 +79,8 @@
   skos:prefLabel "lost ring"@en ;
   skos:definition "Ring lost or destroyed. A ring-stock record, not a bird (RSEA species number 9999)."@en ;
   skos:altLabel "lost ring"@en ;
+  skos:altLabel "lost ring"@en ;
+  skos:altLabel "lost or destroyed ring"@en ;
   skos:altLabel "lost ring"@en ;
   skos:altLabel "lost or destroyed ring"@en .
 
@@ -64,7 +92,9 @@
   skos:definition "Bird sick."@en ;
   skos:scopeNote "Describes the bird rather than the kind of encounter."@en ;
   skos:altLabel "sick"@en ;
-  skos:altLabel "sick"@en .
+  skos:altLabel "sick"@en ;
+  skos:altLabel "sick"@en ;
+  skos:altLabel "sick, rehab or injured"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/X> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
@@ -75,7 +105,9 @@
   skos:scopeNote "The 2 km rule is RSEA's."@en ;
   skos:altLabel "ring recovery"@en ;
   skos:altLabel "recovery"@en ;
-  skos:altLabel "recovery: ringed live bird found or reported more than 2 km from the ringing site, or found dead anywhere"@en .
+  skos:altLabel "recovery: ringed live bird found or reported more than 2 km from the ringing site, or found dead anywhere"@en ;
+  skos:altLabel "recovery"@en ;
+  skos:altLabel "recovery (dead bird or ring found)"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/R> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
@@ -98,6 +130,14 @@
   skos:prefLabel "Encounter code in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/encounter/0>, <https://raphaelnussbaumer.com/afring-codes/encounter/1>, <https://raphaelnussbaumer.com/afring-codes/encounter/2>, <https://raphaelnussbaumer.com/afring-codes/encounter/L>, <https://raphaelnussbaumer.com/afring-codes/encounter/S>, <https://raphaelnussbaumer.com/afring-codes/encounter/X> .
 
+<https://raphaelnussbaumer.com/afring-codes/encounter/safring_2017> a skos:Collection ;
+  skos:prefLabel "Encounter code in SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/encounter/0>, <https://raphaelnussbaumer.com/afring-codes/encounter/1>, <https://raphaelnussbaumer.com/afring-codes/encounter/2>, <https://raphaelnussbaumer.com/afring-codes/encounter/4>, <https://raphaelnussbaumer.com/afring-codes/encounter/L>, <https://raphaelnussbaumer.com/afring-codes/encounter/S>, <https://raphaelnussbaumer.com/afring-codes/encounter/X> .
+
+<https://raphaelnussbaumer.com/afring-codes/encounter/afring_2026> a skos:Collection ;
+  skos:prefLabel "Encounter code in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/encounter/0>, <https://raphaelnussbaumer.com/afring-codes/encounter/1>, <https://raphaelnussbaumer.com/afring-codes/encounter/2>, <https://raphaelnussbaumer.com/afring-codes/encounter/3>, <https://raphaelnussbaumer.com/afring-codes/encounter/4>, <https://raphaelnussbaumer.com/afring-codes/encounter/D>, <https://raphaelnussbaumer.com/afring-codes/encounter/L>, <https://raphaelnussbaumer.com/afring-codes/encounter/S>, <https://raphaelnussbaumer.com/afring-codes/encounter/X> .
+
 <https://raphaelnussbaumer.com/afring-codes/age> a skos:ConceptScheme ;
   skos:prefLabel "Age"@en ;
   skos:definition "Age class of the bird."@en ;
@@ -112,7 +152,9 @@
   skos:definition "Age unknown or the bird cannot be aged."@en ;
   skos:altLabel "unknown"@en ;
   skos:altLabel "unknown"@en ;
-  skos:altLabel "unknown age or unageable, including a bird that looks like a full adult but could be a first-year that has completed its moult"@en .
+  skos:altLabel "unknown age or unageable, including a bird that looks like a full adult but could be a first-year that has completed its moult"@en ;
+  skos:altLabel "unknown"@en ;
+  skos:altLabel "unknown"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/1> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/age> ;
@@ -122,7 +164,9 @@
   skos:definition "Nestling or chick."@en ;
   skos:altLabel "pullus / nestling"@en ;
   skos:altLabel "pullus / nestling"@en ;
-  skos:altLabel "pullus / nestling"@en .
+  skos:altLabel "pullus / nestling"@en ;
+  skos:altLabel "nestling"@en ;
+  skos:altLabel "chick"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/2> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/age> ;
@@ -133,7 +177,9 @@
   skos:scopeNote "Not EURING 2 (full-grown, age unknown)."@en ;
   skos:altLabel "juvenile (free-flying, under parental care)"@en ;
   skos:altLabel "juvenile (free-flying, under parental care)"@en ;
-  skos:altLabel "juvenile: more than 90 % juvenile plumage"@en .
+  skos:altLabel "juvenile: more than 90 % juvenile plumage"@en ;
+  skos:altLabel "juvenile"@en ;
+  skos:altLabel "juvenile"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/3> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/age> ;
@@ -144,7 +190,9 @@
   skos:scopeNote "Not EURING 3 (first calendar year)."@en ;
   skos:altLabel "immature"@en ;
   skos:altLabel "immature"@en ;
-  skos:altLabel "immature: clearly a young bird, more than 10 % adult plumage but not in a distinct immature plumage"@en .
+  skos:altLabel "immature: clearly a young bird, more than 10 % adult plumage but not in a distinct immature plumage"@en ;
+  skos:altLabel "immature"@en ;
+  skos:altLabel "immature"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/4> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/age> ;
@@ -154,7 +202,9 @@
   skos:definition "Bird in full adult plumage."@en ;
   skos:altLabel "adult"@en ;
   skos:altLabel "adult"@en ;
-  skos:altLabel "full adult"@en .
+  skos:altLabel "full adult"@en ;
+  skos:altLabel "adult"@en ;
+  skos:altLabel "adult"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/5> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/age> ;
@@ -164,6 +214,8 @@
   skos:definition "Age in years: up to half a year."@en ;
   skos:scopeNote "SAFRING ages 5-9 count years; 0-4 are plumage classes."@en ;
   skos:altLabel "0-1/2 year"@en ;
+  skos:altLabel "0-6 months"@en ;
+  skos:altLabel "0-6 months"@en ;
   skos:altLabel "0-6 months"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/6> a skos:Concept ;
@@ -173,6 +225,8 @@
   skos:prefLabel "7-12 months"@en ;
   skos:definition "Age in years: half a year to one year."@en ;
   skos:altLabel "1/2-1 year"@en ;
+  skos:altLabel "7-12 months"@en ;
+  skos:altLabel "7-12 months"@en ;
   skos:altLabel "7-12 months"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/7> a skos:Concept ;
@@ -181,6 +235,8 @@
   skos:notation "7" ;
   skos:prefLabel "1-2 years"@en ;
   skos:definition "Age in years: one to two years."@en ;
+  skos:altLabel "1-2 years"@en ;
+  skos:altLabel "1-2 years"@en ;
   skos:altLabel "1-2 years"@en ;
   skos:altLabel "1-2 years"@en .
 
@@ -191,6 +247,8 @@
   skos:prefLabel "2-3 years"@en ;
   skos:definition "Age in years: two to three years."@en ;
   skos:altLabel "2-3 years"@en ;
+  skos:altLabel "2-3 years"@en ;
+  skos:altLabel "2-3 years"@en ;
   skos:altLabel "2-3 years"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/9> a skos:Concept ;
@@ -200,7 +258,9 @@
   skos:prefLabel "3+ years"@en ;
   skos:definition "Age in years: older than three years."@en ;
   skos:altLabel "older (3+ years)"@en ;
-  skos:altLabel "older (3+ years)"@en .
+  skos:altLabel "older (3+ years)"@en ;
+  skos:altLabel "3+ years"@en ;
+  skos:altLabel "3+ years"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/age/10> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/age> ;
@@ -295,6 +355,14 @@
   skos:prefLabel "Age in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/age/0>, <https://raphaelnussbaumer.com/afring-codes/age/1>, <https://raphaelnussbaumer.com/afring-codes/age/2>, <https://raphaelnussbaumer.com/afring-codes/age/3>, <https://raphaelnussbaumer.com/afring-codes/age/4>, <https://raphaelnussbaumer.com/afring-codes/age/10>, <https://raphaelnussbaumer.com/afring-codes/age/11>, <https://raphaelnussbaumer.com/afring-codes/age/12>, <https://raphaelnussbaumer.com/afring-codes/age/13>, <https://raphaelnussbaumer.com/afring-codes/age/14>, <https://raphaelnussbaumer.com/afring-codes/age/15>, <https://raphaelnussbaumer.com/afring-codes/age/16>, <https://raphaelnussbaumer.com/afring-codes/age/17>, <https://raphaelnussbaumer.com/afring-codes/age/18>, <https://raphaelnussbaumer.com/afring-codes/age/19> .
 
+<https://raphaelnussbaumer.com/afring-codes/age/safring_2017> a skos:Collection ;
+  skos:prefLabel "Age in SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/age/0>, <https://raphaelnussbaumer.com/afring-codes/age/1>, <https://raphaelnussbaumer.com/afring-codes/age/2>, <https://raphaelnussbaumer.com/afring-codes/age/3>, <https://raphaelnussbaumer.com/afring-codes/age/4>, <https://raphaelnussbaumer.com/afring-codes/age/5>, <https://raphaelnussbaumer.com/afring-codes/age/6>, <https://raphaelnussbaumer.com/afring-codes/age/7>, <https://raphaelnussbaumer.com/afring-codes/age/8>, <https://raphaelnussbaumer.com/afring-codes/age/9> .
+
+<https://raphaelnussbaumer.com/afring-codes/age/afring_2026> a skos:Collection ;
+  skos:prefLabel "Age in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/age/0>, <https://raphaelnussbaumer.com/afring-codes/age/1>, <https://raphaelnussbaumer.com/afring-codes/age/2>, <https://raphaelnussbaumer.com/afring-codes/age/3>, <https://raphaelnussbaumer.com/afring-codes/age/4>, <https://raphaelnussbaumer.com/afring-codes/age/5>, <https://raphaelnussbaumer.com/afring-codes/age/6>, <https://raphaelnussbaumer.com/afring-codes/age/7>, <https://raphaelnussbaumer.com/afring-codes/age/8>, <https://raphaelnussbaumer.com/afring-codes/age/9> .
+
 <https://raphaelnussbaumer.com/afring-codes/sex> a skos:ConceptScheme ;
   skos:prefLabel "Sex"@en ;
   skos:definition "Sex of the bird."@en ;
@@ -308,6 +376,8 @@
   skos:definition "Sex unknown."@en ;
   skos:altLabel "unknown"@en ;
   skos:altLabel "unknown"@en ;
+  skos:altLabel "unknown"@en ;
+  skos:altLabel "unknown"@en ;
   skos:altLabel "unknown"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/sex/1> a skos:Concept ;
@@ -316,6 +386,8 @@
   skos:notation "1" ;
   skos:prefLabel "male"@en ;
   skos:definition "Male."@en ;
+  skos:altLabel "male"@en ;
+  skos:altLabel "male"@en ;
   skos:altLabel "male"@en ;
   skos:altLabel "male"@en ;
   skos:altLabel "male"@en .
@@ -328,6 +400,8 @@
   skos:definition "Female."@en ;
   skos:altLabel "female"@en ;
   skos:altLabel "female"@en ;
+  skos:altLabel "female"@en ;
+  skos:altLabel "female"@en ;
   skos:altLabel "female"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/sex/3> a skos:Concept ;
@@ -338,7 +412,9 @@
   skos:definition "Probably male."@en ;
   skos:altLabel "male? (probable)"@en ;
   skos:altLabel "male? (probable)"@en ;
-  skos:altLabel "male? (probable)"@en .
+  skos:altLabel "male? (probable)"@en ;
+  skos:altLabel "male?"@en ;
+  skos:altLabel "possibly male"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/sex/4> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/sex> ;
@@ -348,7 +424,9 @@
   skos:definition "Probably female."@en ;
   skos:altLabel "female? (probable)"@en ;
   skos:altLabel "female? (probable)"@en ;
-  skos:altLabel "female? (probable)"@en .
+  skos:altLabel "female? (probable)"@en ;
+  skos:altLabel "female?"@en ;
+  skos:altLabel "possibly female"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/sex/safring_2001> a skos:Collection ;
   skos:prefLabel "Sex in SAFRING Bird Ringing Manual (de Beer et al. 2001), chapter 9 Ringing administration"@en ;
@@ -360,6 +438,14 @@
 
 <https://raphaelnussbaumer.com/afring-codes/sex/rsea_2016> a skos:Collection ;
   skos:prefLabel "Sex in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/sex/0>, <https://raphaelnussbaumer.com/afring-codes/sex/1>, <https://raphaelnussbaumer.com/afring-codes/sex/2>, <https://raphaelnussbaumer.com/afring-codes/sex/3>, <https://raphaelnussbaumer.com/afring-codes/sex/4> .
+
+<https://raphaelnussbaumer.com/afring-codes/sex/safring_2017> a skos:Collection ;
+  skos:prefLabel "Sex in SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/sex/0>, <https://raphaelnussbaumer.com/afring-codes/sex/1>, <https://raphaelnussbaumer.com/afring-codes/sex/2>, <https://raphaelnussbaumer.com/afring-codes/sex/3>, <https://raphaelnussbaumer.com/afring-codes/sex/4> .
+
+<https://raphaelnussbaumer.com/afring-codes/sex/afring_2026> a skos:Collection ;
+  skos:prefLabel "Sex in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/sex/0>, <https://raphaelnussbaumer.com/afring-codes/sex/1>, <https://raphaelnussbaumer.com/afring-codes/sex/2>, <https://raphaelnussbaumer.com/afring-codes/sex/3>, <https://raphaelnussbaumer.com/afring-codes/sex/4> .
 
 <https://raphaelnussbaumer.com/afring-codes/condition> a skos:ConceptScheme ;
@@ -376,7 +462,9 @@
   skos:definition "Nothing special: bird in good condition, released where caught."@en ;
   skos:altLabel "no other code required"@en ;
   skos:altLabel "good"@en ;
-  skos:altLabel "good"@en .
+  skos:altLabel "good"@en ;
+  skos:altLabel "good"@en ;
+  skos:altLabel "no further information required"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/condition/5> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/condition> ;
@@ -384,6 +472,8 @@
   skos:notation "5" ;
   skos:prefLabel "kept"@en ;
   skos:definition "Kept for an experiment before release."@en ;
+  skos:altLabel "kept for experiment before release"@en ;
+  skos:altLabel "kept for experiment before release"@en ;
   skos:altLabel "kept for experiment before release"@en ;
   skos:altLabel "kept for experiment before release"@en .
 
@@ -393,6 +483,8 @@
   skos:notation "6" ;
   skos:prefLabel "rehabilitated"@en ;
   skos:definition "Rehabilitated before release."@en ;
+  skos:altLabel "rehabilitated"@en ;
+  skos:altLabel "rehabilitated"@en ;
   skos:altLabel "rehabilitated"@en ;
   skos:altLabel "rehabilitated"@en ;
   skos:altLabel "rehabilitated"@en .
@@ -405,7 +497,9 @@
   skos:definition "Artificially reared or captive-bred."@en ;
   skos:altLabel "artificially reared"@en ;
   skos:altLabel "artificially reared"@en ;
-  skos:altLabel "captive-bred"@en .
+  skos:altLabel "captive-bred"@en ;
+  skos:altLabel "artificially reared"@en ;
+  skos:altLabel "artificially reared"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/condition/8> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/condition> ;
@@ -415,7 +509,9 @@
   skos:definition "Released away from the place of capture."@en ;
   skos:altLabel "released away from place of capture"@en ;
   skos:altLabel "released away from capture place"@en ;
-  skos:altLabel "released away from capture place"@en .
+  skos:altLabel "released away from capture place"@en ;
+  skos:altLabel "released away from capture place"@en ;
+  skos:altLabel "released away from place of capture"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/condition/9> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/condition> ;
@@ -423,6 +519,8 @@
   skos:notation "9" ;
   skos:prefLabel "oiled and cleaned"@en ;
   skos:definition "Oiled and cleaned before release."@en ;
+  skos:altLabel "oiled and cleaned"@en ;
+  skos:altLabel "oiled and cleaned"@en ;
   skos:altLabel "oiled and cleaned"@en ;
   skos:altLabel "oiled and cleaned"@en ;
   skos:altLabel "oiled and cleaned"@en .
@@ -434,6 +532,7 @@
   skos:prefLabel "blood sample"@en ;
   skos:definition "Blood sample taken."@en ;
   skos:scopeNote "Says nothing about the condition of the bird. On the AFRING upload page; not accepted by the SAFRING template validation (Q20)."@en ;
+  skos:altLabel "blood sample taken"@en ;
   skos:altLabel "blood sample taken"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/condition/safring_2001> a skos:Collection ;
@@ -446,6 +545,14 @@
 
 <https://raphaelnussbaumer.com/afring-codes/condition/rsea_2016> a skos:Collection ;
   skos:prefLabel "Condition in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/condition/0>, <https://raphaelnussbaumer.com/afring-codes/condition/5>, <https://raphaelnussbaumer.com/afring-codes/condition/6>, <https://raphaelnussbaumer.com/afring-codes/condition/7>, <https://raphaelnussbaumer.com/afring-codes/condition/8>, <https://raphaelnussbaumer.com/afring-codes/condition/9>, <https://raphaelnussbaumer.com/afring-codes/condition/10> .
+
+<https://raphaelnussbaumer.com/afring-codes/condition/safring_2017> a skos:Collection ;
+  skos:prefLabel "Condition in SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/condition/0>, <https://raphaelnussbaumer.com/afring-codes/condition/5>, <https://raphaelnussbaumer.com/afring-codes/condition/6>, <https://raphaelnussbaumer.com/afring-codes/condition/7>, <https://raphaelnussbaumer.com/afring-codes/condition/8>, <https://raphaelnussbaumer.com/afring-codes/condition/9> .
+
+<https://raphaelnussbaumer.com/afring-codes/condition/afring_2026> a skos:Collection ;
+  skos:prefLabel "Condition in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/condition/0>, <https://raphaelnussbaumer.com/afring-codes/condition/5>, <https://raphaelnussbaumer.com/afring-codes/condition/6>, <https://raphaelnussbaumer.com/afring-codes/condition/7>, <https://raphaelnussbaumer.com/afring-codes/condition/8>, <https://raphaelnussbaumer.com/afring-codes/condition/9>, <https://raphaelnussbaumer.com/afring-codes/condition/10> .
 
 <https://raphaelnussbaumer.com/afring-codes/marks> a skos:ConceptScheme ;
@@ -461,7 +568,9 @@
   skos:definition "Metal ring only."@en ;
   skos:altLabel "metal only"@en ;
   skos:altLabel "metal only"@en ;
-  skos:altLabel "metal only"@en .
+  skos:altLabel "metal only"@en ;
+  skos:altLabel "metal only"@en ;
+  skos:altLabel "metal ring only"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/1> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/marks> ;
@@ -471,7 +580,9 @@
   skos:definition "Colour rings or leg flags, described in the colour-ring column."@en ;
   skos:altLabel "colour rings"@en ;
   skos:altLabel "colour rings"@en ;
-  skos:altLabel "colour rings"@en .
+  skos:altLabel "colour rings"@en ;
+  skos:altLabel "colour rings"@en ;
+  skos:altLabel "colour ring"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/2> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/marks> ;
@@ -479,6 +590,8 @@
   skos:notation "2" ;
   skos:prefLabel "wing tag"@en ;
   skos:definition "Wing tag."@en ;
+  skos:altLabel "wing tag"@en ;
+  skos:altLabel "wing tag"@en ;
   skos:altLabel "wing tag"@en ;
   skos:altLabel "wing tag"@en ;
   skos:altLabel "wing tag"@en .
@@ -491,6 +604,8 @@
   skos:definition "Nasal saddle."@en ;
   skos:altLabel "nasal saddle"@en ;
   skos:altLabel "nasal saddle"@en ;
+  skos:altLabel "nasal saddle"@en ;
+  skos:altLabel "nasal saddle"@en ;
   skos:altLabel "nasal saddle"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/4> a skos:Concept ;
@@ -499,6 +614,8 @@
   skos:notation "4" ;
   skos:prefLabel "collar"@en ;
   skos:definition "Neck collar."@en ;
+  skos:altLabel "collar"@en ;
+  skos:altLabel "collar"@en ;
   skos:altLabel "collar"@en ;
   skos:altLabel "collar"@en ;
   skos:altLabel "collar"@en .
@@ -511,6 +628,8 @@
   skos:definition "Harness."@en ;
   skos:altLabel "harness"@en ;
   skos:altLabel "harness"@en ;
+  skos:altLabel "harness"@en ;
+  skos:altLabel "harness"@en ;
   skos:altLabel "harness"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/6> a skos:Concept ;
@@ -521,7 +640,9 @@
   skos:definition "Dyes."@en ;
   skos:altLabel "dyes"@en ;
   skos:altLabel "dyes"@en ;
-  skos:altLabel "dyes"@en .
+  skos:altLabel "dyes"@en ;
+  skos:altLabel "dyes"@en ;
+  skos:altLabel "colour dyes"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/7> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/marks> ;
@@ -531,7 +652,9 @@
   skos:definition "Dyes and colour rings."@en ;
   skos:altLabel "dyes and colour rings"@en ;
   skos:altLabel "dyes and colour rings"@en ;
-  skos:altLabel "dyes and colour rings"@en .
+  skos:altLabel "dyes and colour rings"@en ;
+  skos:altLabel "dyes and colour rings"@en ;
+  skos:altLabel "dyes and colour ring"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/8> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/marks> ;
@@ -539,6 +662,8 @@
   skos:notation "8" ;
   skos:prefLabel "radio / transponder"@en ;
   skos:definition "Radio transmitter or transponder."@en ;
+  skos:altLabel "radio / transponder"@en ;
+  skos:altLabel "radio / transponder"@en ;
   skos:altLabel "radio / transponder"@en ;
   skos:altLabel "radio / transponder"@en ;
   skos:altLabel "radio / transponder"@en .
@@ -551,6 +676,8 @@
   skos:definition "Satellite transmitter."@en ;
   skos:altLabel "satellite"@en ;
   skos:altLabel "satellite"@en ;
+  skos:altLabel "satellite"@en ;
+  skos:altLabel "satellite"@en ;
   skos:altLabel "satellite"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/10> a skos:Concept ;
@@ -560,16 +687,18 @@
   skos:prefLabel "Canadian"@en ;
   skos:definition "Colour ring with an inscription."@en ;
   skos:altLabel "Canadian"@en ;
-  skos:altLabel "Canadian"@en .
+  skos:altLabel "Canadian"@en ;
+  skos:altLabel "Canadian (alpha/numeric plastic)"@en ;
+  skos:altLabel "colour ring with inscription (Canadian)"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/11> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/marks> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/marks> ;
   skos:notation "11" ;
   skos:prefLabel "geolocator"@en ;
-  skos:definition "Light-level geolocator or other data logger, usually on a leg-loop harness."@en ;
-  skos:scopeNote "Also on the AFRING upload page as 11 = Geolocator (Q08); not yet accepted by the SAFRING template validation. Code 5 (harness) describes the attachment, not the device. Write the logger ID in the notes."@en ;
-  skos:editorialNote "Proposed by A Rocha Kenya; not in any scheme document."@en .
+  skos:definition "Geolocator."@en ;
+  skos:scopeNote "On the AFRING upload page (Q08), but not yet accepted by the SAFRING template validation (Q20). Code 5 (harness) describes the attachment, not the device. A Rocha Kenya proposed it for other data loggers as well. Write the logger ID in the notes."@en ;
+  skos:altLabel "geolocator"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/marks/safring_2001> a skos:Collection ;
   skos:prefLabel "Marks in SAFRING Bird Ringing Manual (de Beer et al. 2001), chapter 9 Ringing administration"@en ;
@@ -583,6 +712,14 @@
   skos:prefLabel "Marks in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/marks/0>, <https://raphaelnussbaumer.com/afring-codes/marks/1>, <https://raphaelnussbaumer.com/afring-codes/marks/2>, <https://raphaelnussbaumer.com/afring-codes/marks/3>, <https://raphaelnussbaumer.com/afring-codes/marks/4>, <https://raphaelnussbaumer.com/afring-codes/marks/5>, <https://raphaelnussbaumer.com/afring-codes/marks/6>, <https://raphaelnussbaumer.com/afring-codes/marks/7>, <https://raphaelnussbaumer.com/afring-codes/marks/8>, <https://raphaelnussbaumer.com/afring-codes/marks/9> .
 
+<https://raphaelnussbaumer.com/afring-codes/marks/safring_2017> a skos:Collection ;
+  skos:prefLabel "Marks in SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/marks/0>, <https://raphaelnussbaumer.com/afring-codes/marks/1>, <https://raphaelnussbaumer.com/afring-codes/marks/2>, <https://raphaelnussbaumer.com/afring-codes/marks/3>, <https://raphaelnussbaumer.com/afring-codes/marks/4>, <https://raphaelnussbaumer.com/afring-codes/marks/5>, <https://raphaelnussbaumer.com/afring-codes/marks/6>, <https://raphaelnussbaumer.com/afring-codes/marks/7>, <https://raphaelnussbaumer.com/afring-codes/marks/8>, <https://raphaelnussbaumer.com/afring-codes/marks/9>, <https://raphaelnussbaumer.com/afring-codes/marks/10> .
+
+<https://raphaelnussbaumer.com/afring-codes/marks/afring_2026> a skos:Collection ;
+  skos:prefLabel "Marks in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/marks/0>, <https://raphaelnussbaumer.com/afring-codes/marks/1>, <https://raphaelnussbaumer.com/afring-codes/marks/2>, <https://raphaelnussbaumer.com/afring-codes/marks/3>, <https://raphaelnussbaumer.com/afring-codes/marks/4>, <https://raphaelnussbaumer.com/afring-codes/marks/5>, <https://raphaelnussbaumer.com/afring-codes/marks/6>, <https://raphaelnussbaumer.com/afring-codes/marks/7>, <https://raphaelnussbaumer.com/afring-codes/marks/8>, <https://raphaelnussbaumer.com/afring-codes/marks/9>, <https://raphaelnussbaumer.com/afring-codes/marks/10>, <https://raphaelnussbaumer.com/afring-codes/marks/11> .
+
 <https://raphaelnussbaumer.com/afring-codes/brood_patch> a skos:ConceptScheme ;
   skos:prefLabel "Brood patch"@en ;
   skos:definition "State of the brood patch."@en ;
@@ -595,7 +732,8 @@
   skos:prefLabel "none"@en ;
   skos:definition "No brood patch: at least some feathers growing on the belly."@en ;
   skos:scopeNote "SAFRING/AFRING Brood is binary: 0 or n = none, 1 or y = present (AFRING upload page). Older data may use the BTO/EURING 0-5 scale (Q10)."@en ;
-  skos:altLabel "no brood patch: at least some feathers growing on belly"@en .
+  skos:altLabel "no brood patch: at least some feathers growing on belly"@en ;
+  skos:altLabel "no brood patch (0 or n)"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/brood_patch/1> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/brood_patch> ;
@@ -603,7 +741,8 @@
   skos:notation "1" ;
   skos:prefLabel "possible"@en ;
   skos:definition "Possible brood patch: naked belly but skin quite tight, not vascularised."@en ;
-  skos:altLabel "possible brood patch: naked belly but skin quite tight, not vascularised"@en .
+  skos:altLabel "possible brood patch: naked belly but skin quite tight, not vascularised"@en ;
+  skos:altLabel "brood patch present (1 or y)"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/brood_patch/2> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/brood_patch> ;
@@ -616,6 +755,10 @@
 <https://raphaelnussbaumer.com/afring-codes/brood_patch/rsea_2016> a skos:Collection ;
   skos:prefLabel "Brood patch in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/brood_patch/0>, <https://raphaelnussbaumer.com/afring-codes/brood_patch/1>, <https://raphaelnussbaumer.com/afring-codes/brood_patch/2> .
+
+<https://raphaelnussbaumer.com/afring-codes/brood_patch/afring_2026> a skos:Collection ;
+  skos:prefLabel "Brood patch in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/brood_patch/0>, <https://raphaelnussbaumer.com/afring-codes/brood_patch/1> .
 
 <https://raphaelnussbaumer.com/afring-codes/tarsus_method> a skos:ConceptScheme ;
   skos:prefLabel "Tarsus method"@en ;
@@ -723,7 +866,8 @@
   skos:scopeNote "One digit per feather, inner to outer (primaries P1 to P10)."@en ;
   skos:altLabel "old"@en ;
   skos:altLabel "old"@en ;
-  skos:altLabel "old"@en .
+  skos:altLabel "old"@en ;
+  skos:altLabel "old feather remaining"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/1> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/feather_moult> ;
@@ -733,7 +877,8 @@
   skos:definition "Feather missing or in pin."@en ;
   skos:altLabel "missing or in pin"@en ;
   skos:altLabel "missing or in pin"@en ;
-  skos:altLabel "missing or in pin"@en .
+  skos:altLabel "missing or in pin"@en ;
+  skos:altLabel "missing or new feather in pin"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/2> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/feather_moult> ;
@@ -743,7 +888,8 @@
   skos:definition "New feather up to one third grown."@en ;
   skos:altLabel "new, up to 1/3 grown"@en ;
   skos:altLabel "new, up to 1/3 grown"@en ;
-  skos:altLabel "new, up to 1/3 grown"@en .
+  skos:altLabel "new, up to 1/3 grown"@en ;
+  skos:altLabel "emerging, up to 1/3 grown"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/3> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/feather_moult> ;
@@ -751,6 +897,7 @@
   skos:notation "3" ;
   skos:prefLabel "growing 2/3"@en ;
   skos:definition "New feather one to two thirds grown."@en ;
+  skos:altLabel "new, 1/3-2/3 grown"@en ;
   skos:altLabel "new, 1/3-2/3 grown"@en ;
   skos:altLabel "new, 1/3-2/3 grown"@en ;
   skos:altLabel "new, 1/3-2/3 grown"@en .
@@ -763,7 +910,8 @@
   skos:definition "New feather more than two thirds grown, sheath remaining."@en ;
   skos:altLabel "new, more than 2/3 grown"@en ;
   skos:altLabel "new, more than 2/3 grown"@en ;
-  skos:altLabel "new, more than 2/3 grown, sheath remaining"@en .
+  skos:altLabel "new, more than 2/3 grown, sheath remaining"@en ;
+  skos:altLabel "new, 2/3 to full grown, sheath remaining"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/5> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/feather_moult> ;
@@ -773,7 +921,8 @@
   skos:definition "New feather, fully grown."@en ;
   skos:altLabel "new, fully grown"@en ;
   skos:altLabel "new, fully grown"@en ;
-  skos:altLabel "new, fully grown"@en .
+  skos:altLabel "new, fully grown"@en ;
+  skos:altLabel "new, fully developed, no sheath"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/8> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/feather_moult> ;
@@ -782,6 +931,7 @@
   skos:prefLabel "full-grown, age uncertain"@en ;
   skos:definition "Full-grown feather whose generation is uncertain."@en ;
   skos:scopeNote "2001 manual ch. 6 and the AFRING upload page; not in the 2002-2017 workbooks (Q13)."@en ;
+  skos:altLabel "full-grown, age uncertain"@en ;
   skos:altLabel "full-grown, age uncertain"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/9> a skos:Concept ;
@@ -813,6 +963,10 @@
 <https://raphaelnussbaumer.com/afring-codes/feather_moult/rsea_2016> a skos:Collection ;
   skos:prefLabel "Feather moult score in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/feather_moult/0>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/1>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/2>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/3>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/4>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/5>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/9> .
+
+<https://raphaelnussbaumer.com/afring-codes/feather_moult/afring_2026> a skos:Collection ;
+  skos:prefLabel "Feather moult score in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/feather_moult/0>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/1>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/2>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/3>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/4>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/5>, <https://raphaelnussbaumer.com/afring-codes/feather_moult/8> .
 
 <https://raphaelnussbaumer.com/afring-codes/body_moult> a skos:ConceptScheme ;
   skos:prefLabel "Body moult score"@en ;
@@ -899,7 +1053,8 @@
   skos:notation "mz" ;
   skos:prefLabel "Mozambique"@en ;
   skos:definition "Mozambique."@en ;
-  skos:altLabel "mz"@en .
+  skos:altLabel "mz"@en ;
+  skos:altLabel "Mozambique"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/country/rw> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/country> ;
@@ -944,6 +1099,10 @@
 <https://raphaelnussbaumer.com/afring-codes/country/rsea_2016> a skos:Collection ;
   skos:prefLabel "Country in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/country/bu>, <https://raphaelnussbaumer.com/afring-codes/country/cd>, <https://raphaelnussbaumer.com/afring-codes/country/et>, <https://raphaelnussbaumer.com/afring-codes/country/ke>, <https://raphaelnussbaumer.com/afring-codes/country/mz>, <https://raphaelnussbaumer.com/afring-codes/country/rw>, <https://raphaelnussbaumer.com/afring-codes/country/so>, <https://raphaelnussbaumer.com/afring-codes/country/ss>, <https://raphaelnussbaumer.com/afring-codes/country/tz>, <https://raphaelnussbaumer.com/afring-codes/country/ug> .
+
+<https://raphaelnussbaumer.com/afring-codes/country/safring_2017> a skos:Collection ;
+  skos:prefLabel "Country in SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/country/mz> .
 
 <https://raphaelnussbaumer.com/afring-codes/fat> a skos:ConceptScheme ;
   skos:prefLabel "Fat score"@en ;
