@@ -113,10 +113,10 @@
   skos:inScheme <https://raphaelnussbaumer.com/afring-codes/encounter> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/encounter> ;
   skos:notation "R" ;
-  skos:prefLabel "resighting"@en ;
-  skos:definition "Ringed bird identified alive without being caught (colour rings or flags read in the field)."@en ;
-  skos:scopeNote "Would separate resightings from retraps, which share code 2. SAFRING uses 4 for this, and on the AFRING upload page R means rehabilitated and released (Q19)."@en ;
-  skos:editorialNote "Proposed by A Rocha Kenya; not in any scheme document."@en .
+  skos:prefLabel "rehabilitated and released"@en ;
+  skos:definition "Bird rehabilitated and then released."@en ;
+  skos:scopeNote "AFRING upload page only. A Rocha Kenya's proposal R = resighting was withdrawn: resightings use 4 (Q19)."@en ;
+  skos:altLabel "rehabilitated and released"@en .
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/safring_2001> a skos:Collection ;
   skos:prefLabel "Encounter code in SAFRING Bird Ringing Manual (de Beer et al. 2001), chapter 9 Ringing administration"@en ;
@@ -136,7 +136,7 @@
 
 <https://raphaelnussbaumer.com/afring-codes/encounter/afring_2026> a skos:Collection ;
   skos:prefLabel "Encounter code in AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)"@en ;
-  skos:member <https://raphaelnussbaumer.com/afring-codes/encounter/0>, <https://raphaelnussbaumer.com/afring-codes/encounter/1>, <https://raphaelnussbaumer.com/afring-codes/encounter/2>, <https://raphaelnussbaumer.com/afring-codes/encounter/3>, <https://raphaelnussbaumer.com/afring-codes/encounter/4>, <https://raphaelnussbaumer.com/afring-codes/encounter/D>, <https://raphaelnussbaumer.com/afring-codes/encounter/L>, <https://raphaelnussbaumer.com/afring-codes/encounter/S>, <https://raphaelnussbaumer.com/afring-codes/encounter/X> .
+  skos:member <https://raphaelnussbaumer.com/afring-codes/encounter/0>, <https://raphaelnussbaumer.com/afring-codes/encounter/1>, <https://raphaelnussbaumer.com/afring-codes/encounter/2>, <https://raphaelnussbaumer.com/afring-codes/encounter/3>, <https://raphaelnussbaumer.com/afring-codes/encounter/4>, <https://raphaelnussbaumer.com/afring-codes/encounter/D>, <https://raphaelnussbaumer.com/afring-codes/encounter/L>, <https://raphaelnussbaumer.com/afring-codes/encounter/S>, <https://raphaelnussbaumer.com/afring-codes/encounter/X>, <https://raphaelnussbaumer.com/afring-codes/encounter/R> .
 
 <https://raphaelnussbaumer.com/afring-codes/age> a skos:ConceptScheme ;
   skos:prefLabel "Age"@en ;

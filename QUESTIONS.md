@@ -8,7 +8,7 @@ CHANGELOG.md.
 
 ### Encounter code
 
-- **Q01** (code `2`): Retraps and resightings share code 2. Should resightings get their own code again: reinstate SAFRING 4, or adopt R?
+- **Q01** (code `2`): Retraps and resightings share code 2 in RSEA 2016. Will RSEA adopt SAFRING/AFRING 4 = resighting?
   The SAFRING 2001 manual had 4 = resighting; the 2002 workbook and RSEA 2016 dropped it. A Rocha Kenya enters its 26 flag resightings as R and exports them as 2. SAFRING/AFRING now use 4 = resighting (visual or photograph) and 2 = retrap by ringer; R means rehabilitated and released, so it cannot be used for resightings (see Q19). AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data; SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups, https://www.ringing.africa/resources/downloads/upload.xls (code 4 back in Lookups and in the Code validation). The 2017 template still labels 2 'Retrap, resighting'. No RSEA document found.
   *Raised by A Rocha Kenya; Ringing DP.*
 - **Q03** (code `S`): S (sick) describes the bird, not the encounter. Is it a retrap of a sick bird, or can it be a new bird too? Is it still used? Could it become a condition code?
@@ -17,8 +17,9 @@ CHANGELOG.md.
 - **Q04** (code `L`): 0 (ring issued) and L (lost ring) are ring-stock records, not birds, but share the Code column of the bird schedule. Should ring stock be reported separately?
   RSEA asks for species number 9999 on a lost ring. AFRING keeps 0 (ring issued) and L (lost or destroyed ring) and adds D (destroyed ring, no records); the SAFRING template Methods sheet has ring stock entered in the same Rings sheet. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data; SAFRING_data_upload_interim_template_2026.xlsx (2026-01-21), https://www.ringing.africa/resources/downloads/SAFRING_data_upload_interim_template_2026.xlsx. No RSEA document found.
   *Raised by A Rocha Kenya; Ringing DP.*
-- **Q19** (code `R`): The AFRING upload page uses R = rehabilitated and released, which clashes with the A Rocha Kenya proposal R = resighting. Withdraw the proposal in favour of 4? How does R differ from S and from Cond 6? Does RSEA use 3 (retrap by a non-ringer) and D (destroyed ring)?
-  3 and D were added from the AFRING upload page; R keeps the proposed meaning, so the AFRING R is not in the list. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data.
+- **Q23** (code `R`): How does R (rehabilitated and released) differ from S (sick, rehab or injured) and from Cond 6 (rehabilitated)? Which should a rehabilitated bird get?
+  *Raised by Ringing DP.*
+- **Q24** (code `3`): Does RSEA use 3 (retrap by a non-ringer) and D (destroyed ring), added on the AFRING upload page?
   *Raised by Ringing DP.*
 
 ### Age
@@ -104,6 +105,10 @@ CHANGELOG.md.
   In the 2001 manual; the 2002 workbook drops it and adds 0 and S. Valid again: 4 is in the 2017 SAFRING template (Lookups and the Code validation; absent from the 2014 v2 and 2002 v1 files) and on the AFRING upload page. SAFRING Excel Rings program v2, 27 Jun 2017, sheet Lookups, https://www.ringing.africa/resources/downloads/upload.xls; AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data. Used in the SAFRING 2017 ringing report (Paijmans et al. 2019, Biodiversity Observations 10.11, Tables 3-4).
   *Raised by Ringing DP.*
   **Answer:** Yes. 4 = resighting (visual or photograph) is a current SAFRING/AFRING code: back in the 2017 template and on the AFRING upload page.
+- **Q19** (code `R`): The AFRING upload page uses R = rehabilitated and released, which clashes with the A Rocha Kenya proposal R = resighting. Withdraw the proposal in favour of 4? How does R differ from S and from Cond 6? Does RSEA use 3 (retrap by a non-ringer) and D (destroyed ring)?
+  3 and D were added from the AFRING upload page; R keeps the proposed meaning, so the AFRING R is not in the list. AFRING, Upload your data to Afring, column requirements (undated; read 2026-12-18), https://www.ringing.africa/upload_data.
+  *Raised by Ringing DP.*
+  **Answer:** A Rocha Kenya withdraws its proposal R = resighting (2026-12-18): R keeps the AFRING meaning, rehabilitated and released, and resightings use 4. Still open, as new questions: how R differs from S and Cond 6, and whether RSEA uses 3 and D.
 
 ### Marks
 

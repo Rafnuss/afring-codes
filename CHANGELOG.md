@@ -6,6 +6,9 @@ each set of decisions will be tagged so that users can pin a version.
 
 ## Unreleased
 
+- Q19 (decided by A Rocha Kenya, 2026-12-18): the proposed code R = resighting is withdrawn.
+  R is entered as AFRING's R = rehabilitated and released; resightings use 4. Q01 now asks
+  whether RSEA adopts 4. New questions on R vs S and Cond 6, and on 3 and D in RSEA.
 - Two new documents, one column each in every code list: `safring_2017` (SAFRING Excel
   Rings program v2, 27 June 2017) and `afring_2026` (AFRING upload page). New encounter codes
   3 (retrap by non-ringer) and D (destroyed ring) from the AFRING page. Marks 11 (geolocator)
