@@ -1,0 +1,1025 @@
+{
+  "name": "afring-codes",
+  "title": "AFRING codes",
+  "description": "The code lists of the African ringing schemes (SAFRING and RSEA), side by side, with the wording of each scheme document, proposed codes and open questions.",
+  "resources": [
+    {
+      "name": "documents",
+      "path": "documents.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "date",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    },
+    {
+      "name": "lists",
+      "path": "lists.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "list",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "list"
+        ]
+      }
+    },
+    {
+      "name": "questions",
+      "path": "questions.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "list",
+            "type": "string"
+          },
+          {
+            "name": "notation",
+            "type": "string"
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "evidence",
+            "type": "string"
+          },
+          {
+            "name": "raised_by",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "answer",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    },
+    {
+      "name": "encounter",
+      "path": "codes/encounter.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "age",
+      "path": "codes/age.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "sex",
+      "path": "codes/sex.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "condition",
+      "path": "codes/condition.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "marks",
+      "path": "codes/marks.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "brood_patch",
+      "path": "codes/brood_patch.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "tarsus_method",
+      "path": "codes/tarsus_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "bill_method",
+      "path": "codes/bill_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "feather_moult",
+      "path": "codes/feather_moult.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "body_moult",
+      "path": "codes/body_moult.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "country",
+      "path": "codes/country.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "fat",
+      "path": "codes/fat.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "pectoral_muscle",
+      "path": "codes/pectoral_muscle.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    }
+  ]
+}

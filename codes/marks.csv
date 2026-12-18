@@ -1,0 +1,13 @@
+notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016
+0,metal only,Metal ring only.,,accepted,,metal only,metal only,metal only
+1,colour rings,"Colour rings or leg flags, described in the colour-ring column.",,accepted,,colour rings,colour rings,colour rings
+2,wing tag,Wing tag.,,accepted,,wing tag,wing tag,wing tag
+3,nasal saddle,Nasal saddle.,,accepted,,nasal saddle,nasal saddle,nasal saddle
+4,collar,Neck collar.,,accepted,,collar,collar,collar
+5,harness,Harness.,,accepted,,harness,harness,harness
+6,dyes,Dyes.,,accepted,,dyes,dyes,dyes
+7,dyes and colour rings,Dyes and colour rings.,,accepted,,dyes and colour rings,dyes and colour rings,dyes and colour rings
+8,radio / transponder,Radio transmitter or transponder.,,accepted,,radio / transponder,radio / transponder,radio / transponder
+9,satellite,Satellite transmitter.,,accepted,,satellite,satellite,satellite
+10,Canadian,Colour ring with an inscription.,,accepted,,Canadian,Canadian,
+11,geolocator,"Light-level geolocator or other data logger, usually on a leg-loop harness.","Code 5 (harness) describes the attachment, not the device. Write the logger ID in the notes.",proposed,A Rocha Kenya,,,

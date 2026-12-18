@@ -1,0 +1,8 @@
+{
+  "name": "afring-codes",
+  "title": "AFRING codes",
+  "description": "The code lists of the African ringing schemes (SAFRING and RSEA), side by side, with the wording of each scheme document, proposed codes and open questions.",
+  "base_iri": "https://raphaelnussbaumer.com/afring-codes/",
+  "status": "draft, not endorsed by AFRING, SAFRING or RSEA",
+  "license": "to be agreed with AFRING, SAFRING and RSEA"
+}

@@ -1,0 +1,9 @@
+notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016
+0,ring issued,"Ring issued to the ringer, entered when the rings arrive. A ring-stock record, not a bird.",,accepted,,,ring issued,ring issued
+1,new,Bird newly ringed and released.,,accepted,,newly ringed bird,ring on bird / release,new ring on bird / release
+2,retrap,"Ringed bird caught again, or resighted.","Retraps and resightings share this code, except in the 2001 manual (4 = resighting).",accepted,,recapture / control / resighting,"retrap, resighting","retrap, resighting"
+4,resighting,Ringed bird identified without being caught.,Dropped from the 2002 workbook.,accepted,,resighting record,,
+L,lost ring,"Ring lost or destroyed. A ring-stock record, not a bird (RSEA species number 9999).",,accepted,,lost ring,lost ring,lost or destroyed ring
+S,sick,Bird sick.,Describes the bird rather than the kind of encounter.,accepted,,,sick,sick
+X,recovery,"Ringed bird found dead, or found or reported alive away from the ringing site.",The 2 km rule is RSEA's.,accepted,,ring recovery,recovery,"recovery: ringed live bird found or reported more than 2 km from the ringing site, or found dead anywhere"
+R,resighting,Ringed bird identified alive without being caught (colour rings or flags read in the field).,"Would separate resightings from retraps, which share code 2. The SAFRING 2001 manual used 4 for this.",proposed,A Rocha Kenya,,,

@@ -1,0 +1,14 @@
+list,prefLabel,definition,field,scopeNote
+encounter,Encounter code,"Kind of record: a newly ringed bird, a retrap, a recovery, or a ring-stock record.",Code,
+age,Age,Age class of the bird.,Age,"SAFRING 0-4 and RSEA 0-4, 10-19 are plumage classes; SAFRING 5-9 count years. Not EURING ages."
+sex,Sex,Sex of the bird.,Sex,
+condition,Condition,"What was done to the bird, or where it came from, before release.",Cond,"Closer to EURING Manipulated than to EURING Condition."
+marks,Marks,Marks other than the metal ring.,Mark,
+brood_patch,Brood patch,State of the brood patch.,Brood,
+tarsus_method,Tarsus method,How the tarsus was measured.,TM,
+bill_method,Bill method,How the bill was measured.,BM,
+feather_moult,Feather moult score,"Score of one flight feather, written one digit per feather from inner to outer.","Moult (primaries); RSEA Secondaries, Tertials, Tail Moult",
+body_moult,Body moult score,"Moult of one body area, written as three digits for head, upperparts and underparts.",Body Moult,
+country,Country,Country of the ringing locality.,Country,
+fat,Fat score,Subcutaneous fat score.,,Proposed column; not in either schedule.
+pectoral_muscle,Pectoral muscle score,Shape of the pectoral muscle.,,Proposed column; not in either schedule.
