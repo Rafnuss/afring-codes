@@ -1,98 +1,87 @@
 # AFRING codes
 
-The code lists used to record bird ringing in Africa under AFRING: those of SAFRING
-(southern Africa) and of the Ringing Scheme of Eastern Africa (RSEA), side by side, with
-the wording of each scheme document, codes proposed by ringing groups, and the open
-questions about them.
+The codes that bird ringers in Africa write on their ringing schedules (age, sex,
+condition, marks, moult and so on) and what each code means, in one place. The codes of
+SAFRING (southern Africa) and of the Ringing Scheme of Eastern Africa (RSEA) are shown side
+by side, so you can see where they agree and where they differ.
 
-**Status: draft.** Compiled from the published scheme documents (see [Sources](#sources))
-to have one machine-readable reference and one place to settle what each code means. Not
-yet reviewed or endorsed by AFRING, SAFRING or RSEA.
+**This is a draft.** It was put together from the published scheme documents and has not
+yet been reviewed or endorsed by AFRING, SAFRING or RSEA.
 
-## What is here
+## The code lists
 
-| File | Content |
+Click a list to see it as a table.
+
+| List | Column on the schedule |
 |---|---|
-| [`codes/<list>.csv`](codes) | one code list per file, one row per code |
-| [`lists.csv`](lists.csv) | the lists, with the schedule column each one fills |
-| [`documents.csv`](documents.csv) | the scheme documents the codes come from |
-| [`questions.csv`](questions.csv), read as [`QUESTIONS.md`](QUESTIONS.md) | open and answered questions on the codes |
-| [`CHANGELOG.md`](CHANGELOG.md) | decisions taken |
-| [`skos/afring-codes.ttl`](skos) | the same lists as SKOS concept schemes, for software |
-| `datapackage.json` | Frictionless description of the CSV files |
+| [Encounter code](codes/encounter.csv) | Code |
+| [Age](codes/age.csv) | Age |
+| [Sex](codes/sex.csv) | Sex |
+| [Condition](codes/condition.csv) | Cond |
+| [Marks](codes/marks.csv) | Mark |
+| [Brood patch](codes/brood_patch.csv) | Brood |
+| [Tarsus method](codes/tarsus_method.csv) | TM |
+| [Bill method](codes/bill_method.csv) | BM |
+| [Feather moult score](codes/feather_moult.csv) | Moult (primaries); RSEA Secondaries, Tertials, Tail Moult |
+| [Body moult score](codes/body_moult.csv) | Body Moult |
+| [Country](codes/country.csv) | Country |
+| [Fat score](codes/fat.csv) | (proposed, no column yet) |
+| [Pectoral muscle score](codes/pectoral_muscle.csv) | (proposed, no column yet) |
 
-The lists:
+## How to read a list
 
-| List | Schedule column | Used by |
-|---|---|---|
-| `encounter` | `Code`: new, retrap, recovery, ring-stock record | SAFRING, RSEA |
-| `age` | `Age` | SAFRING (0-9), RSEA (0-4, 10-19) |
-| `sex` | `Sex` | SAFRING, RSEA |
-| `condition` | `Cond` | SAFRING, RSEA |
-| `marks` | `Mark` | SAFRING, RSEA |
-| `brood_patch` | `Brood` | RSEA |
-| `tarsus_method` | `TM` | RSEA |
-| `bill_method` | `BM` | RSEA |
-| `feather_moult` | one digit per feather in `Moult` and the RSEA secondary, tertial and tail columns | SAFRING, RSEA |
-| `body_moult` | each digit of `Body Moult` | RSEA |
-| `country` | `Country` | RSEA |
-| `fat`, `pectoral_muscle` | none yet: proposed columns | proposed |
+Each row is one code.
 
-## Columns of a code list
-
-The column names are the [SKOS](https://www.w3.org/TR/skos-reference/) properties they
-become in `skos/afring-codes.ttl`.
-
-| Column | Content |
+| Column | What it means |
 |---|---|
-| `notation` | the code as written in the schedule |
-| `prefLabel` | short name |
-| `definition` | what the code means, common to the schemes that use it |
-| `scopeNote` | differences between schemes, warnings (e.g. not the EURING meaning) |
-| `status` | `accepted` (in a scheme document), `proposed` (suggested, in no document yet), `deprecated` (retired by a decision) |
-| `proposed_by` | for a proposed code, who proposed it |
-| `safring_2001`, `safring_2002`, `rsea_2016`, `safring_2017`, `afring_2026` | the wording in that document (see `documents.csv`); empty = not in it |
+| `code` | the code you write on the schedule |
+| `label` | a short name |
+| `definition` | what the code means |
+| `note` | warnings and differences between the schemes |
+| `status` | `accepted`: in a scheme document; `proposed`: suggested by a ringing group, not in any document yet; `deprecated`: no longer to be used |
+| `proposed_by` | for a proposed code, who suggested it |
+| one column per scheme document | the wording in that document; empty means the code is not in it |
 
-In SKOS each list is a `skos:ConceptScheme` and each code a `skos:Concept`. The codes of
-one document form a `skos:Collection` (e.g. `age/rsea_2016`), and its wording is kept as a
-`skos:altLabel`.
-
-## How to change something
-
-1. Raise a question: add a row to `questions.csv` (once the repository is public, open an
-   issue).
-2. When it is decided, change the code lists, set the question to `answered` with the answer,
-   and add the decision to `CHANGELOG.md`.
-3. Run `python build.py` to check the files and rewrite `datapackage.json`,
-   `skos/afring-codes.ttl` and `QUESTIONS.md`. The GitHub check runs `python build.py --check`.
-
-## Who uses it
-
-- [Ringing DP](https://github.com/Rafnuss/Ringing-DP) reads the labels and questions from
-  here, and its translation tables (`translations/rsea_2016`, `translations/safring_2001`)
-  give the Ringing DP value of each code. Its tests fail when a code here has no translation.
-- The A Rocha Kenya ringing database builds its code tables from here and adds only its own
-  entry rules and data questions.
-
-Not here: translations to other standards (in Ringing DP), species and ringer numbers
-(on the AFRING portal), and questions about one group's records (in that group's database).
-
-[euring-codes](https://github.com/Rafnuss/euring-codes) has the EURING code tables in the
-same layout.
-
-## Sources
-
-Accessed 2026-12-17 (the 2017 and 2026 documents 2026-12-18). See `documents.csv`.
+The scheme documents:
 
 | Column | Document |
 |---|---|
-| `safring_2001` | SAFRING Bird Ringing Manual (de Beer et al. 2001), chapter 9 *Ringing administration*: <https://www.ringing.africa/resources/manuals/ring-manual-09.pdf> |
-| `safring_2002` | SAFRING Excel Rings program, Version 1 (21 June 2002), sheets Methods and Lookups: <https://birds4africa.org/wp-content/uploads/2022/11/Safring-form-for-data-upload.xls> |
-| `rsea_2016` | RSEA Electronic Ring Schedule, March 2016 (sheets Introduction and Lookups), copy in the Ngulia workbooks: <https://github.com/A-Rocha-Kenya/ngulia-dataset> |
-| `safring_2017` | SAFRING Excel Rings program, Version 2 (27 June 2017), sheets Introduction, Methods and Lookups; the interim 2026 template keeps these sheets: <https://www.ringing.africa/resources/downloads/upload.xls> |
-| `afring_2026` | AFRING, *Upload your data to Afring*, column requirements (undated, read 2026-12-18): <https://www.ringing.africa/upload_data> |
+| `safring_2001` | [SAFRING Bird Ringing Manual (de Beer et al. 2001), chapter 9 Ringing administration](https://www.ringing.africa/resources/manuals/ring-manual-09.pdf) |
+| `safring_2002` | [SAFRING Excel Rings program, version 1, sheets Methods and Lookups](https://birds4africa.org/wp-content/uploads/2022/11/Safring-form-for-data-upload.xls) |
+| `rsea_2016` | [RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)](https://github.com/A-Rocha-Kenya/ngulia-dataset) |
+| `safring_2017` | [SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)](https://www.ringing.africa/resources/downloads/upload.xls) |
+| `afring_2026` | [AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)](https://www.ringing.africa/upload_data) |
 
-The AFRING upload page lists the codes, but the 2017 template's validation is older (Q20); whether the portal checks uploads against either list is not published.
+**Watch out:** the same digit can mean different things in different schemes. An RSEA or
+SAFRING age 2 is a juvenile, but a EURING age 2 is a full-grown bird of unknown age.
+
+## Questions and decisions
+
+Questions about what a code means, or what it should mean, are kept as
+[issues](https://github.com/Rafnuss/afring-codes/issues?q=is%3Aissue+label%3Aquestion).
+Anyone can read them; to comment or ask a new question you need a free GitHub account.
+When a question is decided, the list is changed and the issue is closed with the answer.
+Each set of changes is summarised under
+[Releases](https://github.com/Rafnuss/afring-codes/releases).
+
+## For software and data managers
+
+- `datapackage.json` describes the CSV files as a [Frictionless](https://frictionlessdata.io)
+  data package; `skos/afring-codes.ttl` has the same lists as
+  [SKOS](https://www.w3.org/TR/skos-reference/) concept schemes (`code` becomes
+  `skos:notation`, `label` `skos:prefLabel`, `note` `skos:scopeNote`; each document's codes
+  form a `skos:Collection`).
+- `lists.csv` lists the code lists, `documents.csv` the scheme documents, `vocabulary.json`
+  the repository.
+- After editing a list, run `python build.py`: it checks the files and rewrites
+  `datapackage.json` and the SKOS file. The GitHub check runs `python build.py --check`.
+- [Ringing DP](https://github.com/Rafnuss/Ringing-DP) reads these lists and gives the
+  Ringing DP value of each code in its translation tables. The A Rocha Kenya ringing database
+  builds its code tables from them.
+- Not here: species and ringer numbers (on the [AFRING portal](https://www.ringing.africa)),
+  translations to other standards (in Ringing DP), and questions about one group's records.
+- [euring-codes](https://github.com/Rafnuss/euring-codes) has the EURING code tables in the
+  same layout.
 
 ## Licence
 

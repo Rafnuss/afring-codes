@@ -1,5 +1,5 @@
-notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
-1,folded knee to folded foot,From behind the folded knee to the folded foot.,"The SAFRING manual recommends the ESF method (foot bent 90 degrees, from the notch), which has the end points of 4 (Q11). AFRING has a free-text Tarsus_method field.",accepted,,,,from behind folded knee to folded foot (standard in East Africa),,
+code,label,definition,note,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
+1,folded knee to folded foot,From behind the folded knee to the folded foot.,"The SAFRING manual recommends the ESF method (foot bent 90 degrees, from the notch), which has the end points of 4 (issue 11). AFRING has a free-text Tarsus_method field.",accepted,,,,from behind folded knee to folded foot (standard in East Africa),,
 2,notch to last scale,From the notch of the knee to the last full scale.,,accepted,,,,from notch of knee to last full scale,,
 3,folded knee to toe,From behind the folded knee to the extended toe (base of the claw).,,accepted,,,,from behind folded knee to extended toe (base of claw),,
 4,notch to folded foot,From the notch of the knee to the folded foot.,,accepted,,,,from notch of knee to folded foot,,

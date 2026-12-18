@@ -1,4 +1,4 @@
-notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
+code,label,definition,note,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
 0,metal only,Metal ring only.,,accepted,,metal only,metal only,metal only,metal only,metal ring only
 1,colour rings,"Colour rings or leg flags, described in the colour-ring column.",,accepted,,colour rings,colour rings,colour rings,colour rings,colour ring
 2,wing tag,Wing tag.,,accepted,,wing tag,wing tag,wing tag,wing tag,wing tag
@@ -10,4 +10,4 @@ notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_
 8,radio / transponder,Radio transmitter or transponder.,,accepted,,radio / transponder,radio / transponder,radio / transponder,radio / transponder,radio / transponder
 9,satellite,Satellite transmitter.,,accepted,,satellite,satellite,satellite,satellite,satellite
 10,Canadian,Colour ring with an inscription.,,accepted,,Canadian,Canadian,,Canadian (alpha/numeric plastic),colour ring with inscription (Canadian)
-11,geolocator,Geolocator.,"On the AFRING upload page (Q08), but not yet accepted by the SAFRING template validation (Q20). Code 5 (harness) describes the attachment, not the device. A Rocha Kenya proposed it for other data loggers as well. Write the logger ID in the notes.",accepted,A Rocha Kenya,,,,,geolocator
+11,geolocator,Geolocator.,"On the AFRING upload page (issue 8), but not yet accepted by the SAFRING template validation (issue 20). Code 5 (harness) describes the attachment, not the device. A Rocha Kenya proposed it for other data loggers as well. Write the logger ID in the notes.",accepted,A Rocha Kenya,,,,,geolocator

@@ -1,5 +1,5 @@
-notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
-0,0,Pectoral muscle score 0 on a 0-3 scale.,Same 0-3 scale as ESF and EURING Pectoral Muscle (Q16). Neither schedule has a pectoral muscle column.,proposed,A Rocha Kenya,,,,,
+code,label,definition,note,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
+0,0,Pectoral muscle score 0 on a 0-3 scale.,Same 0-3 scale as ESF and EURING Pectoral Muscle (issue 16). Neither schedule has a pectoral muscle column.,proposed,A Rocha Kenya,,,,,
 1,1,Pectoral muscle score 1 on a 0-3 scale.,,proposed,A Rocha Kenya,,,,,
 2,2,Pectoral muscle score 2 on a 0-3 scale.,,proposed,A Rocha Kenya,,,,,
 3,3,Pectoral muscle score 3 on a 0-3 scale.,,proposed,A Rocha Kenya,,,,,

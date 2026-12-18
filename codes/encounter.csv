@@ -1,11 +1,11 @@
-notation,prefLabel,definition,scopeNote,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
+code,label,definition,note,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
 0,ring issued,"Ring issued to the ringer, entered when the rings arrive. A ring-stock record, not a bird.",,accepted,,,ring issued,ring issued,ring issued,ring issued
 1,new,Bird newly ringed and released.,,accepted,,newly ringed bird,ring on bird / release,new ring on bird / release,ring on bird / release,ringing initial record
 2,retrap,"Ringed bird caught again, or resighted.","Retraps and resightings share this code, except in the 2001 manual, the 2017 template and on the AFRING upload page (4 = resighting). AFRING: retrap by the ringer; 3 = retrap by a non-ringer.",accepted,,recapture / control / resighting,"retrap, resighting","retrap, resighting","retrap, resighting",retrap by ringer
-3,retrap by non-ringer,Ringed bird caught again by someone who is not a ringer.,AFRING upload page only (Q19).,accepted,,,,,,retrap by non-ringer
-4,resighting,Ringed bird identified without being caught.,Dropped from the 2002 workbook; back in the 2017 SAFRING template and on the AFRING upload page (Q02).,accepted,,resighting record,,,resighting record,resighting (visual or photograph)
-D,destroyed ring,"Ring destroyed, with no bird records. A ring-stock record, not a bird.",AFRING upload page only; L also covers destroyed rings (Q19).,accepted,,,,,,"destroyed ring, no records"
+3,retrap by non-ringer,Ringed bird caught again by someone who is not a ringer.,AFRING upload page only (issue 19).,accepted,,,,,,retrap by non-ringer
+4,resighting,Ringed bird identified without being caught.,Dropped from the 2002 workbook; back in the 2017 SAFRING template and on the AFRING upload page (issue 2).,accepted,,resighting record,,,resighting record,resighting (visual or photograph)
+D,destroyed ring,"Ring destroyed, with no bird records. A ring-stock record, not a bird.",AFRING upload page only; L also covers destroyed rings (issue 19).,accepted,,,,,,"destroyed ring, no records"
 L,lost ring,"Ring lost or destroyed. A ring-stock record, not a bird (RSEA species number 9999).",,accepted,,lost ring,lost ring,lost or destroyed ring,lost ring,lost or destroyed ring
 S,sick,Bird sick.,Describes the bird rather than the kind of encounter.,accepted,,,sick,sick,sick,"sick, rehab or injured"
 X,recovery,"Ringed bird found dead, or found or reported alive away from the ringing site.",The 2 km rule is RSEA's.,accepted,,ring recovery,recovery,"recovery: ringed live bird found or reported more than 2 km from the ringing site, or found dead anywhere",recovery,recovery (dead bird or ring found)
-R,rehabilitated and released,Bird rehabilitated and then released.,AFRING upload page only. A Rocha Kenya's proposal R = resighting was withdrawn: resightings use 4 (Q19).,accepted,,,,,,rehabilitated and released
+R,rehabilitated and released,Bird rehabilitated and then released.,AFRING upload page only. A Rocha Kenya's proposal R = resighting was withdrawn: resightings use 4 (issue 19).,accepted,,,,,,rehabilitated and released
