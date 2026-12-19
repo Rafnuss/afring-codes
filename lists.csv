@@ -10,5 +10,5 @@ bill_method,Bill method,How the bill was measured.,BM,
 feather_moult,Feather moult score,"Score of one flight feather, written one digit per feather from inner to outer.","Moult (primaries); RSEA Secondaries, Tertials, Tail Moult",
 body_moult,Body moult score,"Moult of one body area, written as three digits for head, upperparts and underparts.",Body Moult,
 country,Country,Country of the ringing locality.,Country,
-fat,Fat score,Subcutaneous fat score.,,Proposed column; not in either schedule.
-pectoral_muscle,Pectoral muscle score,Shape of the pectoral muscle.,,Proposed column; not in either schedule.
+fat,Fat score,Subcutaneous fat score.,"(proposed, no column yet)",Proposed column; not in either schedule.
+pectoral_muscle,Pectoral muscle score,Shape of the pectoral muscle.,"(proposed, no column yet)",Proposed column; not in either schedule.

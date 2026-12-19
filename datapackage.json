@@ -1,45 +1,9 @@
 {
   "name": "afring-codes",
+  "id": "https://raphaelnussbaumer.com/afring-codes/",
   "title": "AFRING codes",
-  "description": "The code lists of the African ringing schemes (SAFRING and RSEA), side by side, with the wording of each scheme document and proposed codes.",
+  "description": "The codes that bird ringers in Africa write on their ringing schedules (age, sex, condition, marks, moult and so on) and what each code means, in one place. The codes of SAFRING (southern Africa) and of the Ringing Scheme of Eastern Africa (RSEA) are shown side by side, so you can see where they agree and where they differ.",
   "resources": [
-    {
-      "name": "documents",
-      "path": "documents.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "id",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "title",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "date",
-            "type": "string"
-          },
-          {
-            "name": "url",
-            "type": "string"
-          }
-        ],
-        "primaryKey": [
-          "id"
-        ]
-      }
-    },
     {
       "name": "lists",
       "path": "lists.csv",

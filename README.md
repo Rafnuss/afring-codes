@@ -66,15 +66,25 @@ Each set of changes is summarised under
 
 ## For software and data managers
 
+The lists are plain CSV files. `build.py` also writes two files from them:
+
 - `datapackage.json` describes the CSV files as a [Frictionless](https://frictionlessdata.io)
-  data package; `skos/afring-codes.ttl` has the same lists as
-  [SKOS](https://www.w3.org/TR/skos-reference/) concept schemes (`code` becomes
-  `skos:notation`, `label` `skos:prefLabel`, `note` `skos:scopeNote`; each document's codes
-  form a `skos:Collection`).
-- `lists.csv` lists the code lists, `documents.csv` the scheme documents, `vocabulary.json`
-  the repository.
-- After editing a list, run `python build.py`: it checks the files and rewrites
-  `datapackage.json` and the SKOS file. The GitHub check runs `python build.py --check`.
+  data package, so tools can read and validate them.
+- `skos/afring-codes.ttl` has the same lists as [SKOS](https://www.w3.org/TR/skos-reference/),
+  the W3C standard for publishing code lists and vocabularies as linked data, so each code
+  has a stable web address (IRI) other datasets can point to. Each list is a
+  `skos:ConceptScheme` and each row a `skos:Concept`: `code` becomes `skos:notation`, `label`
+  `skos:prefLabel`, `definition` `skos:definition`, `note` `skos:scopeNote`, and the wording
+  in each scheme document a `skos:altLabel`. The codes found in one document form a `skos:Collection`.
+
+What you edit: the files in `codes/`, `lists.csv` (one row per list: label, definition, the
+column on the schedule it belongs to) `datapackage.json` (name, title, description and `id`, the base IRI of the SKOS file; the build
+rewrites only its resources) and this README (the table of scheme documents is read by the build). After editing, run `python build.py`. It checks the CSV files (required
+columns, no repeated code, valid `status`), rewrites `datapackage.json`, the SKOS file and the
+table of lists above, and stops with a message if something is wrong. The GitHub check
+runs `python build.py --check`, which fails if a written file is out of date, then validates
+the data package and the SKOS file.
+
 - [Ringing DP](https://github.com/Rafnuss/Ringing-DP) reads these lists and gives the
   Ringing DP value of each code in its translation tables. The A Rocha Kenya ringing database
   builds its code tables from them.
