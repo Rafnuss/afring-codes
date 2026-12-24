@@ -114,6 +114,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -189,6 +193,10 @@
           },
           {
             "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
             "type": "string"
           }
         ],
@@ -266,6 +274,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -341,6 +353,10 @@
           },
           {
             "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
             "type": "string"
           }
         ],
@@ -418,6 +434,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -493,6 +513,10 @@
           },
           {
             "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
             "type": "string"
           }
         ],
@@ -570,6 +594,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -645,6 +673,10 @@
           },
           {
             "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
             "type": "string"
           }
         ],
@@ -722,6 +754,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -797,6 +833,90 @@
           },
           {
             "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ]
+      }
+    },
+    {
+      "name": "body_moult_progression",
+      "path": "codes/body_moult_progression.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "note",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "safring_2001",
+            "type": "string"
+          },
+          {
+            "name": "safring_2002",
+            "type": "string"
+          },
+          {
+            "name": "rsea_2016",
+            "type": "string"
+          },
+          {
+            "name": "safring_2017",
+            "type": "string"
+          },
+          {
+            "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
             "type": "string"
           }
         ],
@@ -874,6 +994,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -950,6 +1074,10 @@
           {
             "name": "afring_2026",
             "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
+            "type": "string"
           }
         ],
         "primaryKey": [
@@ -1025,6 +1153,10 @@
           },
           {
             "name": "afring_2026",
+            "type": "string"
+          },
+          {
+            "name": "ark_body_moult_2010",
             "type": "string"
           }
         ],

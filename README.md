@@ -24,6 +24,7 @@ Click a list to see it as a table.
 | [Bill method](codes/bill_method.csv) | BM |
 | [Feather moult score](codes/feather_moult.csv) | Moult (primaries); RSEA Secondaries, Tertials, Tail Moult |
 | [Body moult score](codes/body_moult.csv) | Body Moult |
+| [Active Body Moult Progression](codes/body_moult_progression.csv) | ARK Body MLT (suffix) |
 | [Country](codes/country.csv) | Country |
 | [Fat score](codes/fat.csv) | (proposed, no column yet) |
 | [Pectoral muscle score](codes/pectoral_muscle.csv) | (proposed, no column yet) |
@@ -40,7 +41,7 @@ Each row is one code.
 | `note` | warnings and differences between the schemes |
 | `status` | `accepted`: in a scheme document; `proposed`: suggested by a ringing group, not in any document yet; `deprecated`: no longer to be used |
 | `proposed_by` | for a proposed code, who suggested it |
-| one column per scheme document | the wording in that document; empty means the code is not in it |
+| one column per source document | a short rendering of the definition in that source, where recorded |
 
 The scheme documents:
 
@@ -51,6 +52,7 @@ The scheme documents:
 | `rsea_2016` | [RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)](https://github.com/A-Rocha-Kenya/ngulia-dataset) |
 | `safring_2017` | [SAFRING Excel Rings program, version 2, sheets Introduction, Methods and Lookups (also in the interim 2026 template)](https://www.ringing.africa/resources/downloads/upload.xls) |
 | `afring_2026` | [AFRING, Upload your data to Afring: column requirements (undated; read 2026-12-18)](https://www.ringing.africa/upload_data) |
+| `ark_body_moult_2010` | [Colin Jackson, A Rocha Kenya, The bird in the hand: Body moult codes (2010, version 16.5)](#ark-body-moult-source) |
 
 **Watch out:** the same digit can mean different things in different schemes. An RSEA or
 SAFRING age 2 is a juvenile, but a EURING age 2 is a full-grown bird of unknown age.
@@ -63,6 +65,16 @@ Anyone can read them; to comment or ask a new question you need a free GitHub ac
 When a question is decided, the list is changed and the issue is closed with the answer.
 Each set of changes is summarised under
 [Releases](https://github.com/Rafnuss/afring-codes/releases).
+
+### A Rocha Kenya body-moult progression
+
+In A Rocha Kenya (ARK) field notebooks, a `Body MLT` entry such as `221/1` combines the [regional body-moult intensity scores](codes/body_moult.csv) `221` (head 2, upperparts 2, underparts 1) with the [Active Body Moult Progression score](codes/body_moult_progression.csv) `1` (mostly worn feathers, with some new growth). The suffix describes overall body plumage. The [flight-feather moult scale](codes/feather_moult.csv) scores individual feathers.
+
+The correspondence between the legacy Access field `BodyMltCondition` and the notebook suffix remains unconfirmed. One legacy row contains `6`, whose meaning in that field remains unresolved.
+
+#### ARK body moult source
+
+Colin Jackson, A Rocha Kenya and Ringing Scheme of East Africa. *The bird in the hand. Body moult codes*, version 16.5, signed Timau, 2010. The list follows the section “Active Body Moult Progression” in the ARK-Birds Word copy.
 
 ## For software and data managers
 

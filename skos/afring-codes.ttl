@@ -1010,6 +1010,64 @@
   skos:prefLabel "Body moult score in RSEA Electronic Ring Schedule, sheets Introduction and Lookups (copy in the Ngulia workbooks)"@en ;
   skos:member <https://raphaelnussbaumer.com/afring-codes/body_moult/0>, <https://raphaelnussbaumer.com/afring-codes/body_moult/1>, <https://raphaelnussbaumer.com/afring-codes/body_moult/2>, <https://raphaelnussbaumer.com/afring-codes/body_moult/3> .
 
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression> a skos:ConceptScheme ;
+  skos:prefLabel "Active Body Moult Progression"@en ;
+  skos:definition "Stage of feather replacement across the body plumage."@en ;
+  skos:scopeNote "Recorded after a slash following the three regional intensity digits."@en ;
+  dcterms:isPartOf <https://raphaelnussbaumer.com/afring-codes/> .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/0> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:notation "0" ;
+  skos:prefLabel "worn plumage"@en ;
+  skos:definition "Body feathers are old and worn."@en ;
+  skos:altLabel "Body feathers are old and worn."@en .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/1> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:notation "1" ;
+  skos:prefLabel "early replacement"@en ;
+  skos:definition "Some body feathers are new, but most are still old and worn."@en ;
+  skos:altLabel "Some body feathers are new, but most are still old and worn."@en .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/2> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:notation "2" ;
+  skos:prefLabel "half replaced"@en ;
+  skos:definition "About half the body feathers are new and half are old."@en ;
+  skos:altLabel "About half the body feathers are new and half are old."@en .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/3> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:notation "3" ;
+  skos:prefLabel "mostly replaced"@en ;
+  skos:definition "Most body feathers are new."@en ;
+  skos:altLabel "Most body feathers are new."@en .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/4> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:notation "4" ;
+  skos:prefLabel "fully replaced"@en ;
+  skos:definition "All body feathers are fresh."@en ;
+  skos:altLabel "All body feathers are fresh."@en .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/5> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/afring-codes/body_moult_progression> ;
+  skos:notation "5" ;
+  skos:prefLabel "feather age uncertain"@en ;
+  skos:definition "It is unclear whether the body feathers are old or new."@en ;
+  skos:altLabel "It is unclear whether the body feathers are old or new."@en .
+
+<https://raphaelnussbaumer.com/afring-codes/body_moult_progression/ark_body_moult_2010> a skos:Collection ;
+  skos:prefLabel "Active Body Moult Progression in Colin Jackson, A Rocha Kenya, The bird in the hand: Body moult codes (2010, version 16.5)"@en ;
+  skos:member <https://raphaelnussbaumer.com/afring-codes/body_moult_progression/0>, <https://raphaelnussbaumer.com/afring-codes/body_moult_progression/1>, <https://raphaelnussbaumer.com/afring-codes/body_moult_progression/2>, <https://raphaelnussbaumer.com/afring-codes/body_moult_progression/3>, <https://raphaelnussbaumer.com/afring-codes/body_moult_progression/4>, <https://raphaelnussbaumer.com/afring-codes/body_moult_progression/5> .
+
 <https://raphaelnussbaumer.com/afring-codes/country> a skos:ConceptScheme ;
   skos:prefLabel "Country"@en ;
   skos:definition "Country of the ringing locality."@en ;

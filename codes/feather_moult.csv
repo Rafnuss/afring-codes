@@ -1,10 +1,10 @@
-code,label,definition,note,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026
-0,old,Old feather.,"One digit per feather, inner to outer (primaries P1 to P10).",accepted,,old,old,old,,old feather remaining
-1,missing or pin,Feather missing or in pin.,,accepted,,missing or in pin,missing or in pin,missing or in pin,,missing or new feather in pin
-2,growing 1/3,New feather up to one third grown.,,accepted,,"new, up to 1/3 grown","new, up to 1/3 grown","new, up to 1/3 grown",,"emerging, up to 1/3 grown"
-3,growing 2/3,New feather one to two thirds grown.,,accepted,,"new, 1/3-2/3 grown","new, 1/3-2/3 grown","new, 1/3-2/3 grown",,"new, 1/3-2/3 grown"
-4,almost grown,"New feather more than two thirds grown, sheath remaining.",,accepted,,"new, more than 2/3 grown","new, more than 2/3 grown","new, more than 2/3 grown, sheath remaining",,"new, 2/3 to full grown, sheath remaining"
-5,new,"New feather, fully grown.",,accepted,,"new, fully grown","new, fully grown","new, fully grown",,"new, fully developed, no sheath"
-8,"full-grown, age uncertain",Full-grown feather whose generation is uncertain.,2001 manual ch. 6 and the AFRING upload page; not in the 2002-2017 workbooks (issue 13).,accepted,,"full-grown, age uncertain",,,,"full-grown, age uncertain"
-9,"moulting, not scored",Tail moulting but not scored (the whole tail score is 9).,,accepted,,,,"tail moulting, not scored",,
-X,absent,Feather absent (e.g. reduced P10).,"Only drawn on an example moult card (2001 manual ch. 6, Fig. 6.12), not a defined code; write nine digits instead (issue 13).",deprecated,,absent P10,,,,
+code,label,definition,note,status,proposed_by,safring_2001,safring_2002,rsea_2016,safring_2017,afring_2026,ark_body_moult_2010
+0,old,Old feather.,"One digit per feather, inner to outer (primaries P1 to P10).",accepted,,old,old,old,,old feather remaining,
+1,missing or pin,Feather missing or in pin.,,accepted,,missing or in pin,missing or in pin,missing or in pin,,missing or new feather in pin,
+2,growing 1/3,New feather up to one third grown.,,accepted,,"new, up to 1/3 grown","new, up to 1/3 grown","new, up to 1/3 grown",,"emerging, up to 1/3 grown",
+3,growing 2/3,New feather one to two thirds grown.,,accepted,,"new, 1/3-2/3 grown","new, 1/3-2/3 grown","new, 1/3-2/3 grown",,"new, 1/3-2/3 grown",
+4,almost grown,"New feather more than two thirds grown, sheath remaining.",,accepted,,"new, more than 2/3 grown","new, more than 2/3 grown","new, more than 2/3 grown, sheath remaining",,"new, 2/3 to full grown, sheath remaining",
+5,new,"New feather, fully grown.",,accepted,,"new, fully grown","new, fully grown","new, fully grown",,"new, fully developed, no sheath",
+8,"full-grown, age uncertain",Full-grown feather whose generation is uncertain.,2001 manual ch. 6 and the AFRING upload page; not in the 2002-2017 workbooks (issue 13).,accepted,,"full-grown, age uncertain",,,,"full-grown, age uncertain",
+9,"moulting, not scored",Tail moulting but not scored (the whole tail score is 9).,,accepted,,,,"tail moulting, not scored",,,
+X,absent,Feather absent (e.g. reduced P10).,"Only drawn on an example moult card (2001 manual ch. 6, Fig. 6.12), not a defined code; write nine digits instead (issue 13).",deprecated,,absent P10,,,,,
